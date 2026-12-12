@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Космічні операції · FiveCore</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="govno.css">
+</head>
+<body>
+
+<!-- ===== ХЕДЕР ===== -->
+<header class="site-header">
+  <div class="container-fluid header-inner">
+    <a href="index.html" class="logo">
+      <i class="fas fa-rocket"></i>
+      <span>FiveCore<span class="logo-accent"></span></span>
+    </a>
+    <div class="header-actions">
+      <div class="lang-switch">
+        <button type="button" class="lang-btn active" data-lang="ua">UA</button>
+        <span class="lang-divider">|</span>
+        <button type="button" class="lang-btn" data-lang="en">EN</button>
+      </div>
+      <button type="button" class="btn-random btn-random-moon" id="randomMoon">
+        <i class="fas fa-moon"></i>
+        <span data-ua="Місяць" data-en="Moon">Місяць</span>
+      </button>
+      <button type="button" class="btn-random btn-random-mars" id="randomMars">
+        <i class="fas fa-planet-ringed"></i>
+        <span data-ua="Марс" data-en="Mars">Марс</span>
+      </button>
+      <button type="button" class="btn-random btn-random-deep" id="randomDeep">
+        <i class="fas fa-star"></i>
+        <span data-ua="Далекий космос" data-en="Deep Space">Далекий космос</span>
+      </button>
+      <a href="index.html" class="btn-home">
+        <i class="fas fa-house"></i>
+        <span data-ua="Головна" data-en="Home">Головна</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<!-- ============================================================ -->
+<!-- ===== СЕКЦІЯ 1: МІСЯЧНІ ОПЕРАЦІЇ ===== -->
+<!-- ============================================================ -->
+<section class="container mt-5 mb-4">
+  <div class="section-title section-title-moon text-center mb-2">
+    <div class="moon-icon-wrap mb-3">
+      <div class="moon-icon"><i class="fas fa-moon"></i></div>
+    </div>
+    <h1 class="display-5 fw-bold moon-title mb-2"
+        data-ua="Місячні операції" data-en="Lunar Operations">Місячні операції</h1>
+    <p class="lead moon-subtitle mb-0"
+       data-ua="Ключові апарати та наукові комплекси програми «Аполлон»"
+       data-en="Key spacecraft and scientific complexes of the Apollo program">
+      Ключові апарати та наукові комплекси програми «Аполлон»
+    </p>
+  </div>
+</section>
+
+<div class="container-fluid mt-4">
+  <div class="row g-3 justify-content-center">
+
+    <!-- Card 1: Apollo LM -->
+    <div class="col-xl-3 col-lg-3 col-md-6 col-sm-6">
+      <section class="card h-100 rounded-4">
+        <img src="apollo.jpg" class="card-img-top" alt="Apollo Lunar Module">
+        <div class="card-body">
+          <h4 class="card-title"><i class="fas fa-rocket"></i> Apollo LM</h4>
+          <p class="card-text"
+             data-ua="Apollo Lunar Module (LM) — перший і єдиний пілотований космічний апарат, створений компанією Grumman виключно для посадки на Місяць та роботи у вакуумі."
+             data-en="Apollo Lunar Module (LM) — the first and only crewed spacecraft built by Grumman exclusively for landing on the Moon and operating in vacuum.">
+            Apollo Lunar Module (LM) — перший і єдиний пілотований космічний апарат, створений компанією Grumman виключно для посадки на Місяць та роботи у вакуумі.
+          </p>
+        </div>
+        <a href="apollo1.html" class="btn btn-primary">
+          <i class="fas fa-arrow-right"></i>
+          <span data-ua="Більше..." data-en="More...">Більше...</span>
+        </a>
+      </section>
+    </div>
+
+    <!-- Card 2: Lunar Roving Vehicle -->
+    <div class="col-xl-3 col-lg-3 col-md-6 col-sm-6">
+      <section class="card h-100 rounded-4">
+        <img src="huesos.jpg" class="card-img-top" alt="Lunar Roving Vehicle">
+        <div class="card-body">
+          <h4 class="card-title"><i class="fas fa-car-side"></i> Lunar Roving Vehicle</h4>
+          <p class="card-text"
+             data-ua="Місячний автомобіль (LRV) — чотириколісний електромобіль, що використовувався у місіях «Аполлон-15, 16, 17» для пересування поверхнею Місяця."
+             data-en="Lunar Roving Vehicle (LRV) — a four-wheeled electric car used on Apollo 15, 16, and 17 missions to travel across the lunar surface.">
+            Місячний автомобіль (LRV) — чотириколісний електромобіль, що використовувався у місіях «Аполлон-15, 16, 17» для пересування поверхнею Місяця.
+          </p>
+        </div>
+        <a href="apollo2.html" class="btn btn-primary">
+          <i class="fas fa-arrow-right"></i>
+          <span data-ua="Більше..." data-en="More...">Більше...</span>
+        </a>
+      </section>
+    </div>
+
+    <!-- Card 3: ALSEP -->
+    <div class="col-xl-3 col-lg-3 col-md-6 col-sm-6">
+      <section class="card h-100 rounded-4">
+        <img src="apollo3.jpg" class="card-img-top" alt="ALSEP">
+        <div class="card-body">
+          <h4 class="card-title"><i class="fas fa-microscope"></i> ALSEP</h4>
+          <p class="card-text"
+             data-ua="Apollo Lunar Surface Experiments Package — комплект наукових приладів для поверхні Місяця: сейсмометри, магнітометри, лазерні відбивачі."
+             data-en="Apollo Lunar Surface Experiments Package — a set of scientific instruments for the lunar surface: seismometers, magnetometers, laser reflectors.">
+            Apollo Lunar Surface Experiments Package — комплект наукових приладів для поверхні Місяця: сейсмометри, магнітометри, лазерні відбивачі.
+          </p>
+        </div>
+        <a href="apollo3.html" class="btn btn-primary">
+          <i class="fas fa-arrow-right"></i>
+          <span data-ua="Більше..." data-en="More...">Більше...</span>
+        </a>
+      </section>
+    </div>
+
+    <!-- Card 4: Surveyor -->
+    <div class="col-xl-3 col-lg-3 col-md-6 col-sm-6">
+      <section class="card h-100 rounded-4">
+        <img src="apollo4.jpg" class="card-img-top" alt="Surveyor">
+        <div class="card-body">
+          <h4 class="card-title"><i class="fas fa-robot"></i> Surveyor</h4>
+          <p class="card-text"
+             data-ua="Автоматичні міжпланетні станції NASA (1966–1968) — безпілотні апарати для м'якої посадки та розвідки місць висадки «Аполлонів»."
+             data-en="NASA's robotic interplanetary stations (1966–1968) — uncrewed probes for soft landing and reconnaissance of Apollo landing sites.">
+            Автоматичні міжпланетні станції NASA (1966–1968) — безпілотні апарати для м'якої посадки та розвідки місць висадки «Аполлонів».
+          </p>
+        </div>
+        <a href="apollo4.html" class="btn btn-primary">
+          <i class="fas fa-arrow-right"></i>
+          <span data-ua="Більше..." data-en="More...">Більше...</span>
+        </a>
+      </section>
+    </div>
+
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- ===== СЕКЦІЯ 2: МАРСІАНСЬКІ ОПЕРАЦІЇ ===== -->
+<!-- ============================================================ -->
+<section class="container mt-5 mb-4">
+  <div class="section-title section-title-mars text-center mb-2">
+    <div class="mars-icon-wrap mb-3">
+      <div class="mars-icon"><i class="fas fa-planet-ringed"></i></div>
+    </div>
+    <h1 class="display-5 fw-bold mars-title mb-2"
+        data-ua="Марсіанські операції" data-en="Mars Operations">Марсіанські операції</h1>
+    <p class="lead mars-subtitle mb-0"
+       data-ua="Дослідження Червоної планети: ровери, посадкові модулі та орбітальні апарати"
+       data-en="Exploration of the Red Planet: rovers, landers, and orbital spacecraft">
+      Дослідження Червоної планети: ровери, посадкові модулі та орбітальні апарати
+    </p>
+  </div>
+</section>
+
+<div class="container-fluid mt-4">
+  <div class="row g-3 justify-content-center">
+
+    <!-- Mars Card 1: Opportunity -->
+    <div class="col-xl-3 col-lg-3 col-md-6 col-sm-6">
+      <section class="card card-mars h-100 rounded-4">
+        <img src="https://kor.ill.in.ua/m/1200x0/2162764.jpg" class="card-img-top" alt="Opportunity">
+        <div class="card-body">
+          <h4 class="card-title"><i class="fas fa-car-side"></i> Opportunity</h4>
+          <p class="card-text"
+             data-ua="Другий марсохід NASA проєкту Mars Exploration Rover. Пропрацював на Марсі 15 років замість запланованих 92 діб, подолав 45,16 км і знайшов докази давньої води."
+             data-en="NASA's second rover of the Mars Exploration Rover project. Operated on Mars for 15 years instead of the planned 92 days, covered 45.16 km, and found evidence of ancient water.">
+            Другий марсохід NASA проєкту Mars Exploration Rover. Пропрацював на Марсі 15 років замість запланованих 92 діб, подолав 45,16 км і знайшов докази давньої води.
+          </p>
+        </div>
+        <a href="mars1.html" class="btn btn-primary btn-mars">
+          <i class="fas fa-arrow-right"></i>
+          <span data-ua="Більше..." data-en="More...">Більше...</span>
+        </a>
+      </section>
+    </div>
+
+    <!-- Mars Card 2: Curiosity -->
+    <div class="col-xl-3 col-lg-3 col-md-6 col-sm-6">
+      <section class="card card-mars h-100 rounded-4">
+        <img src="https://static.ukrinform.com/photos/2021_11/thumb_files/630_360_1636121888-9
+95.jpg" class="card-img-top" alt="Curiosity">
+        <div class="card-body">
+          <h4 class="card-title"><i class="fas fa-car-side"></i> Curiosity</h4>
+          <p class="card-text"
+             data-ua="Марсохід NASA розміром з автомобіль, частина програми «Марсіанська наукова лабораторія». Досліджує кратер Ґейла, шукає сліди давнього життя та вивчає клімат Марса."
+             data-en="A car-sized NASA rover, part of the Mars Science Laboratory program. It explores Gale Crater, searching for signs of ancient life and studying Mars' climate.">
+            Марсохід NASA розміром з автомобіль, частина програми «Марсіанська наукова лабораторія». Досліджує кратер Ґейла, шукає сліди давнього життя та вивчає клімат Марса.
+          </p>
+        </div>
+        <a href="mars2.html" class="btn btn-primary btn-mars">
+          <i class="fas fa-arrow-right"></i>
+          <span data-ua="Більше..." data-en="More...">Більше...</span>
+        </a>
+      </section>
+    </div>
+
+    <!-- Mars Card 3: Mars Odyssey -->
+    <div class="col-xl-3 col-lg-3 col-md-6 col-sm-6">
+      <section class="card card-mars h-100 rounded-4">
+        <img src="https://cdn.mos.cms.futurecdn.net/KMGk5tAif8UnpsKPxAh2pR.jpg.webp" class="card-img-top" alt="Mars Odyssey">
+        <div class="card-body">
+          <h4 class="card-title"><i class="fas fa-satellite"></i> Mars Odyssey</h4>
+          <p class="card-text"
+             data-ua="Орбітальний апарат NASA, що досліджує Марс з 2001 року. Виявив великі запаси водяного льоду під поверхнею планети та використовується як ретранслятор для марсоходів."
+             data-en="NASA orbiter studying Mars since 2001. Discovered large water ice reserves beneath the planet's surface and serves as a relay for rovers.">
+            Орбітальний апарат NASA, що досліджує Марс з 2001 року. Виявив великі запаси водяного льоду під поверхнею планети та використовується як ретранслятор для марсоходів.
+          </p>
+        </div>
+        <a href="mars3.html" class="btn btn-primary btn-mars">
+          <i class="fas fa-arrow-right"></i>
+          <span data-ua="Більше..." data-en="More...">Більше...</span>
+        </a>
+      </section>
+    </div>
+
+    <!-- Mars Card 4: Mars Express -->
+    <div class="col-xl-3 col-lg-3 col-md-6 col-sm-6">
+      <section class="card card-mars h-100 rounded-4">
+        <img src="https://universemagazine.com/wp-content/uploads/2022/11/mars_express.jpg" class="card-img-top" alt="Mars Express">
+        <div class="card-body">
+          <h4 class="card-title"><i class="fas fa-satellite"></i> Mars Express</h4>
+          <p class="card-text"
+             data-ua="Орбітальний апарат ESA з спускним модулем «Бігль-2». Виявив водяний лід у полярних шапках, метан в атмосфері та підземне солоне озеро поблизу південного полюса."
+             data-en="ESA orbiter with the Beagle 2 lander. Discovered water ice in polar caps, methane in the atmosphere, and an underground salt lake near the south pole.">
+            Орбітальний апарат ESA з спускним модулем «Бігль-2». Виявив водяний лід у полярних шапках, метан в атмосфері та підземне солоне озеро поблизу південного полюса.
+          </p>
+        </div>
+        <a href="mars4.html" class="btn btn-primary btn-mars">
+          <i class="fas fa-arrow-right"></i>
+          <span data-ua="Більше..." data-en="More...">Більше...</span>
+        </a>
+      </section>
+    </div>
+
+    <!-- Mars Card 5: MRO -->
+    <div class="col-xl-3 col-lg-3 col-md-6 col-sm-6">
+      <section class="card card-mars h-100 rounded-4">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRILHcMWAGY1P5kRgt
+FZfxaKj5HdM02XfAnCQ3BOHkp-w&s=10" class="card-img-top" alt="Mars Reconnaissance Orbiter">
+        <div class="card-body">
+          <h4 class="card-title"><i class="fas fa-satellite-dish"></i> MRO</h4>
+          <p class="card-text"
+             data-ua="Mars Reconnaissance Orbiter — багатофункціональна станція NASA з камерою HiRISE. Виявила поклади скла на Марсі, сфотографувала лавини та загадкові структури на поверхні."
+             data-en="Mars Reconnaissance Orbiter — NASA's multipurpose station with the HiRISE camera. Discovered glass deposits on Mars, photographed avalanches and mysterious surface structures.">
+            Mars Reconnaissance Orbiter — багатофункціональна станція NASA з камерою HiRISE. Виявила поклади скла на Марсі, сфотографувала лавини та загадкові структури на поверхні.
+          </p>
+        </div>
+        <a href="mars5.html" class="btn btn-primary btn-mars">
+          <i class="fas fa-arrow-right"></i>
+          <span data-ua="Більше..." data-en="More...">Більше...</span>
+        </a>
+      </section>
+    </div>
+
+    <!-- Mars Card 6: Mangalyaan -->
+    <div class="col-xl-3 col-lg-3 col-md-6 col-sm-6">
+      <section class="card card-mars h-100 rounded-4">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0CsQm3Hl2OIZPliqF5
+LfFyJMF7EKudl6i5YYWEPvx7OZvLLzRg0TiP3Ld&s=10" class="card-img-top" alt="Mangalyaan">
+        <div class="card-body">
+          <h4 class="card-title"><i class="fas fa-satellite"></i> Mangalyaan</h4>
+          <p class="card-text"
+             data-ua="Індійський космічний зонд ISRO (2013–2022). Найдешевша місія до Марса в історії (24 млн доларів) і перша, яка досягла орбіти Марса з першої спроби."
+             data-en="Indian ISRO space probe (2013–2022). The cheapest Mars mission in history ($24 million) and the first to reach Mars orbit on the first attempt.">
+            Індійський космічний зонд ISRO (2013–2022). Найдешевша місія до Марса в історії (24 млн доларів) і перша, яка досягла орбіти Марса з першої спроби.
+          </p>
+        </div>
+        <a href="mars6.html" class="btn btn-primary btn-mars">
+          <i class="fas fa-arrow-right"></i>
+          <span data-ua="Більше..." data-en="More...">Більше...</span>
+        </a>
+      </section>
+    </div>
+
+    <!-- Mars Card 7: MAVEN -->
+    <div class="col-xl-3 col-lg-3 col-md-6 col-sm-6">
+      <section class="card card-mars h-100 rounded-4">
+        <img src="https://science.gsfc.nasa.gov/images/mission_thumbs/maven-600px.png" class="card-img-top" alt="MAVEN">
+        <div class="card-body">
+          <h4 class="card-title"><i class="fas fa-satellite"></i> MAVEN</h4>
+          <p class="card-text"
+             data-ua="Mars Atmosphere and Volatile Evolution — орбітальний апарат NASA (2013). Досліджує втрату атмосфери Марса та її взаємодію з сонячним вітром."
+             data-en="Mars Atmosphere and Volatile Evolution — NASA orbiter (2013). Studies the loss of Mars' atmosphere and its interaction with the solar wind.">
+            Mars Atmosphere and Volatile Evolution — орбітальний апарат NASA (2013). Досліджує втрату атмосфери Марса та її взаємодію з сонячним вітром.
+          </p>
+        </div>
+        <a href="mars7.html" class="btn btn-primary btn-mars">
+          <i class="fas fa-arrow-right"></i>
+          <span data-ua="Більше..." data-en="More...">Більше...</span>
+        </a>
+      </section>
+    </div>
+
+    <!-- Mars Card 8: ExoMars TGO -->
+    <div class="col-xl-3 col-lg-3 col-md-6 col-sm-6">
+      <section class="card card-mars h-100 rounded-4">
+        <img src="https://explorationscience.esa.int/wp-content/uploads/2026/01/ExoMars-Trace-Ga
+s-Orbiter-TGO.jpg" class="card-img-top" alt="ExoMars Trace Gas Orbiter">
+        <div class="card-body">
+          <h4 class="card-title"><i class="fas fa-satellite"></i> ExoMars TGO</h4>
+          <p class="card-text"
+             data-ua="ExoMars Trace Gas Orbiter — орбітальний апарат ESA/Roscosmos (2016). Досліджує походження метану та інших домішок в атмосфері Марса, шукає джерела метану."
+             data-en="ExoMars Trace Gas Orbiter — ESA/Roscosmos orbiter (2016). Studies the origin of methane and other trace gases in Mars' atmosphere, searching for methane sources.">
+            ExoMars Trace Gas Orbiter — орбітальний апарат ESA/Roscosmos (2016). Досліджує походження метану та інших домішок в атмосфері Марса, шукає джерела метану.
+          </p>
+        </div>
+        <a href="mars8.html" class="btn btn-primary btn-mars">
+          <i class="fas fa-arrow-right"></i>
+          <span data-ua="Більше..." data-en="More...">Більше...</span>
+        </a>
+      </section>
+    </div>
+
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- ===== СЕКЦІЯ 3: ДАЛЕКІ МІСІЇ ===== -->
+<!-- ============================================================ -->
+<section class="container mt-5 mb-4">
+  <div class="section-title section-title-deep text-center mb-2">
+    <div class="deep-icon-wrap mb-3">
+      <div class="deep-icon"><i class="fas fa-star"></i></div>
+    </div>
+    <h1 class="display-5 fw-bold deep-title mb-2"
+        data-ua="Далекі місії" data-en="Deep Space Missions">Далекі місії</h1>
+    <p class="lead deep-subtitle mb-0"
+       data-ua="Апарати, що досліджують зовнішні планети та міжзоряний простір"
+       data-en="Spacecraft exploring outer planets and interstellar space">
+      Апарати, що досліджують зовнішні планети та міжзоряний простір
+    </p>
+  </div>
+</section>
+
+<div class="container-fluid mt-4">
+  <div class="row g-3 justify-content-center">
+
+    <!-- Card 1: Voyager 1 -->
+    <div class="col-xl-3 col-lg-3 col-md-6 col-sm-6">
+      <section class="card card-deep h-100 rounded-4">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThcvnetQqbJlfjU57oBQ
+z-ebXLH36AmWuM40iLTEHHEA&s=10" class="card-img-top" alt="Voyager 1">
+        <div class="card-body">
+          <h4 class="card-title"><i class="fas fa-satellite"></i> Voyager 1</h4>
+          <p class="card-text"
+             data-ua="Найвіддаленіший від Землі об'єкт, створений людиною. Запущений у 1977 році, досліджував Юпітер і Сатурн, а з 2012 року перебуває в міжзоряному просторі."
+             data-en="The most distant human-made object from Earth. Launched in 1977, studied Jupiter and Saturn, and since 2012 has been in interstellar space.">
+            Найвіддаленіший від Землі об'єкт, створений людиною. Запущений у 1977 році, досліджував Юпітер і Сатурн, а з 2012 року перебуває в міжзоряному просторі.
+          </p>
+        </div>
+        <a href="voyager1.html" class="btn btn-primary btn-deep">
+          <i class="fas fa-arrow-right"></i>
+          <span data-ua="Більше..." data-en="More...">Більше...</span>
+        </a>
+      </section>
+    </div>
+
+    <!-- Card 2: Voyager 2 -->
+    <div class="col-xl-3 col-lg-3 col-md-6 col-sm-6">
+      <section class="card card-deep h-100 rounded-4">
+        <img src="https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia21/pia21839/PIA21839.tif?w=1536" class="card-img-top" alt="Voyager 2">
+        <div class="card-body">
+          <h4 class="card-title"><i class="fas fa-satellite"></i> Voyager 2</h4>
+          <p class="card-text"
+             data-ua="Єдиний апарат, що відвідав обидва крижані гіганти — Уран і Нептун. Запущений у 1977 році, з 2018 року перебуває в міжзоряному просторі."
+             data-en="The only spacecraft to visit both ice giants — Uranus and Neptune. Launched in 1977, it has been in interstellar space since 2018.">
+            Єдиний апарат, що відвідав обидва крижані гіганти — Уран і Нептун. Запущений у 1977 році, з 2018 року перебуває в міжзоряному просторі.
+          </p>
+        </div>
+        <a href="voyager2.html" class="btn btn-primary btn-deep">
+          <i class="fas fa-arrow-right"></i>
+          <span data-ua="Більше..." data-en="More...">Більше...</span>
+        </a>
+      </section>
+    </div>
+
+    <!-- Card 3: Parker Solar Probe -->
+    <div class="col-xl-3 col-lg-3 col-md-6 col-sm-6">
+      <section class="card card-deep h-100 rounded-4">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6HEXNB3ncLhtN0Jjj7
+vnz81H-Y3F9CnBT0i3khqXwnp124dEoT6a_u1E&s=10" class="card-img-top" alt="Parker Solar Probe">
+        <div class="card-body">
+          <h4 class="card-title"><i class="fas fa-sun"></i> Parker Solar Probe</h4>
+          <p class="card-text"
+             data-ua="Найшвидший космічний апарат в історії (до 200 км/с). Досліджує сонячну корону, наближаючись до Сонця на 6 млн км завдяки тепловому щиту."
+             data-en="The fastest spacecraft in history (up to 200 km/s). Studies the solar corona, approaching the Sun to within 6 million km thanks to its heat shield.">
+            Найшвидший космічний апарат в історії (до 200 км/с). Досліджує сонячну корону, наближаючись до Сонця на 6 млн км завдяки тепловому щиту.
+          </p>
+        </div>
+        <a href="parker.html" class="btn btn-primary btn-deep">
+          <i class="fas fa-arrow-right"></i>
+          <span data-ua="Більше..." data-en="More...">Більше...</span>
+        </a>
+      </section>
+    </div>
+
+    <!-- Card 4: New Horizons -->
+    <div class="col-xl-3 col-lg-3 col-md-6 col-sm-6">
+      <section class="card card-deep h-100 rounded-4">
+        <img src="https://science.nasa.gov/wp-content/uploads/2017/12/new-horizons-4q-poster-v4.png" class="card-img-top" alt="New Horizons">
+        <div class="card-body">
+          <h4 class="card-title"><i class="fas fa-meteor"></i> New Horizons</h4>
+          <p class="card-text"
+             data-ua="Перший апарат, що дослідив Плутон (2015) та об'єкт поясу Койпера Аррокот (2019). Запущений у 2006 році, прямує до межі Сонячної системи."
+             data-en="The first spacecraft to explore Pluto (2015) and the Kuiper Belt object Arrokoth (2019). Launched in 2006, it is heading toward the edge of the Solar System.">
+            Перший апарат, що дослідив Плутон (2015) та об'єкт поясу Койпера Аррокот (2019). Запущений у 2006 році, прямує до межі Сонячної системи.
+          </p>
+        </div>
+        <a href="newhorizons.html" class="btn btn-primary btn-deep">
+          <i class="fas fa-arrow-right"></i>
+          <span data-ua="Більше..." data-en="More...">Більше...</span>
+        </a>
+      </section>
+    </div>
+
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- ===== КНОПКА «ПОЛЕТІТИ В КОСМОС» ===== -->
+<!-- ============================================================ -->
+<section class="container launch-section">
+  <div class="text-center">
+    <a href="cosmo.html" class="btn-space-lg">
+      <span class="btn-space-icon"><i class="fas fa-rocket"></i></span>
+      <span data-ua="Полетіти в космос" data-en="Fly to Space">Полетіти в космос</span>
+      <span class="btn-space-arrow"><i class="fas fa-arrow-right"></i></span>
+    </a>
+    <p class="launch-hint mt-3 mb-0">
+      <i class="fas fa-star me-1"></i>
+      <span data-ua="Готовий покинути Землю?" data-en="Ready to leave Earth?">Готовий покинути Землю?</span>
+      <i class="fas fa-star ms-1"></i>
+    </p>
+  </div>
+</section>
+
+<script src="govnishe.js"></script>
+</body>
+</html>

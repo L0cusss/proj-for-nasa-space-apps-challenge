@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ExoMars Trace Gas Orbiter · Details</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="govno.css">
+  <!-- 3D-модель (model-viewer) -->
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
+</head>
+<body class="detail-page mars-detail-page">
+
+<header class="site-header">
+  <div class="container-fluid header-inner">
+    <a href="index.html" class="logo">
+      <i class="fas fa-rocket"></i>
+      <span>FiveCore<span class="logo-accent"></span></span>
+    </a>
+    <div class="header-actions">
+      <div class="lang-switch">
+        <button type="button" class="lang-btn active" data-lang="ua">UA</button>
+        <span class="lang-divider">|</span>
+        <button type="button" class="lang-btn" data-lang="en">EN</button>
+      </div>
+      <button type="button" class="btn-random btn-random-moon" id="randomMoon">
+        <i class="fas fa-moon"></i>
+        <span data-ua="Місяць" data-en="Moon">Місяць</span>
+      </button>
+      <button type="button" class="btn-random btn-random-mars" id="randomMars">
+        <i class="fas fa-planet-ringed"></i>
+        <span data-ua="Марс" data-en="Mars">Марс</span>
+      </button>
+      <button type="button" class="btn-random btn-random-deep" id="randomDeep">
+        <i class="fas fa-star"></i>
+        <span data-ua="Далекий космос" data-en="Deep Space">Далекий космос</span>
+      </button>
+      <a href="index.html" class="btn-home">
+        <i class="fas fa-house"></i>
+        <span data-ua="Головна" data-en="Home">Головна</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<div class="container py-5">
+  <a href="index.html" class="btn btn-outline-light btn-sm mb-4 rounded-pill">
+    <i class="fas fa-arrow-left me-1"></i>
+    <span data-ua="Назад до карток" data-en="Back to cards">Назад до карток</span>
+  </a>
+
+  <header class="text-center mb-5">
+    <h1 class="display-5 fw-bold text-white">
+      <i class="fas fa-satellite me-2" style="color:#ff8e6e;"></i>
+      ExoMars Trace Gas Orbiter
+    </h1>
+    <p class="lead text-light-emphasis"
+       data-ua="Орбітальний апарат ESA/Roscosmos для вивчення атмосфери Марса"
+       data-en="ESA/Roscosmos orbiter for studying the Martian atmosphere">Орбітальний апарат ESA/Roscosmos для вивчення атмосфери Марса</p>
+  </header>
+
+  <div class="row g-3 mb-5">
+    <div class="col-md-8">
+      <div class="gallery-main rounded-4 overflow-hidden">
+        <img src="https://explorationscience.esa.int/wp-content/uploads/2026/01/ExoMars-Trace-Gas-Orbiter-TGO.jpg" alt="ExoMars Trace Gas Orbiter" class="w-100 h-100 object-fit-cover">
+      </div>
+    </div>
+    <div class="col-md-4 d-flex flex-column gap-3">
+      <div class="gallery-thumb rounded-4 overflow-hidden flex-fill">
+        <img src="https://www.asc-csa.gc.ca/images/recherche/tiles/e10df659-c6f8-49dc-bbda-a40bf91210ba.jpg" alt="TGO spacecraft" class="w-100 h-100 object-fit-cover">
+      </div>
+      <div class="gallery-thumb rounded-4 overflow-hidden flex-fill">
+        <img src="https://www.russianspaceweb.com/images/spacecraft/planetary/mars/exomars/2016/design/silo_1.jpg" alt="TGO image of Mars" class="w-100 h-100 object-fit-cover">
+      </div>
+    </div>
+  </div>
+
+  <div class="row g-4">
+    <div class="col-lg-8">
+      <article class="info-card p-4 rounded-4">
+        <h3 class="h5 text-white mb-3">
+          <i class="fas fa-info-circle me-2" style="color:#ff8e6e;"></i>
+          <span data-ua="Загальна інформація" data-en="General Information">Загальна інформація</span>
+        </h3>
+        <p class="text-light-emphasis mb-3" style="line-height:1.8;"
+           data-ua="ExoMars Trace Gas Orbiter (TGO) — космічний апарат, запущений 14 березня 2016 року для вивчення походження домішок в атмосфері Марса. Апарат збудовано за програмою «ЕкзоМарс» спеціалістами європейського і російського космічних агентств. До квітня 2018 року переведений на низьку колову орбіту висотою близько 400 кілометрів. З 21 квітня 2018 року почалася наукова місія."
+           data-en="ExoMars Trace Gas Orbiter (TGO) is a spacecraft launched on March 14, 2016 to study the origin of trace gases in the Martian atmosphere. The spacecraft was built under the ExoMars program by specialists from the European and Russian space agencies. By April 2018, it was transferred to a low circular orbit at an altitude of about 400 kilometers. The science mission began on April 21, 2018.">
+          <strong class="text-white">ExoMars Trace Gas Orbiter (TGO)</strong> — космічний апарат, запущений 14 березня 2016 року для вивчення походження домішок в атмосфері Марса. Апарат збудовано за програмою «ЕкзоМарс» спеціалістами європейського і російського космічних агентств. До квітня 2018 року переведений на низьку колову орбіту висотою близько 400 кілометрів. З 21 квітня 2018 року почалася наукова місія.
+        </p>
+        <p class="text-light-emphasis mb-3" style="line-height:1.8;"
+           data-ua="Космічний апарат дослідить і з'ясує природу виникнення в атмосфері Марса домішок метану, водяної пари й інших газів, про вміст яких на Червоній планеті відомо з 2003 року. Наявність метану, який швидко розкладається під впливом ультрафіолетового випромінення, говорить про його постійне надходження з невідомого джерела. Таким джерелом можуть бути копалини або біосфера — живі організми."
+           data-en="The spacecraft will study and determine the nature of methane, water vapor, and other gases in the Martian atmosphere, whose presence on the Red Planet has been known since 2003. The presence of methane, which rapidly decomposes under ultraviolet radiation, indicates its constant supply from an unknown source. Such a source could be minerals or the biosphere — living organisms.">
+          Космічний апарат дослідить і з'ясує природу виникнення в атмосфері Марса домішок метану, водяної пари й інших газів, про вміст яких на Червоній планеті відомо з 2003 року. Наявність метану, який швидко розкладається під впливом ультрафіолетового випромінення, говорить про його постійне надходження з невідомого джерела. Таким джерелом можуть бути копалини або біосфера — живі організми.
+        </p>
+        <p class="text-light-emphasis mb-0" style="line-height:1.8;"
+           data-ua="ExoMars Trace Gas Orbiter виявить місця виникнення метану, щоб апарат «Екзормарс-ровер» висадився в ті місця. Європейське космічне агентство має і другу мету: випробувати нову технологію входу в атмосферу, спуску і посадки космічних апаратів на поверхню планет. «Орбітер» мав на борту посадковий модуль «Скіапареллі». 2 березня 2019 року CaSSIS зробив знімок, на котрому видно спускний апарат InSight, парашут і дві половини капсули, котрі захищали InSight під час його входу в атмосферу Марса — теплозахисний екран і задню панель."
+           data-en="ExoMars Trace Gas Orbiter will identify methane sources for the ExoMars rover to land in those locations. ESA has a second goal: to test new technology for atmospheric entry, descent, and landing of spacecraft on planetary surfaces. The orbiter carried the Schiaparelli lander. On March 2, 2019, CaSSIS captured an image showing the InSight lander, its parachute, and the two halves of the capsule that protected InSight during its entry into the Martian atmosphere — the heat shield and the back shell.">
+          ExoMars Trace Gas Orbiter виявить місця виникнення метану, щоб апарат «Екзормарс-ровер» висадився в ті місця. Європейське космічне агентство має і другу мету: випробувати нову технологію входу в атмосферу, спуску і посадки космічних апаратів на поверхню планет. «Орбітер» мав на борту посадковий модуль «Скіапареллі». 2 березня 2019 року CaSSIS зробив знімок, на котрому видно спускний апарат InSight, парашут і дві половини капсули, котрі захищали InSight під час його входу в атмосферу Марса — теплозахисний екран і задню панель.
+        </p>
+      </article>
+    </div>
+
+    <div class="col-lg-4">
+      <aside class="info-card p-4 rounded-4 h-100">
+        <h3 class="h5 text-white mb-3">
+          <i class="fas fa-cogs me-2" style="color:#ff8e6e;"></i>
+          <span data-ua="Характеристики" data-en="Specifications">Характеристики</span>
+        </h3>
+        <ul class="spec-list list-unstyled mb-0">
+          <li><span data-ua="Назва" data-en="Name">Назва</span><strong>ExoMars TGO</strong></li>
+          <li><span data-ua="Агентства" data-en="Agencies">Агентства</span><strong>ESA / Roscosmos</strong></li>
+          <li><span data-ua="Запуск" data-en="Launch">Запуск</span><strong>2016</strong></li>
+          <li><span data-ua="Орбіта" data-en="Orbit">Орбіта</span><strong>~400 km</strong></li>
+          <li><span data-ua="Початок місії" data-en="Mission start">Початок місії</span><strong>2018</strong></li>
+          <li><span data-ua="Камера" data-en="Camera">Камера</span><strong>CaSSIS</strong></li>
+          <li><span data-ua="Посадковий модуль" data-en="Lander">Посадковий модуль</span><strong>Schiaparelli</strong></li>
+          <li><span data-ua="Статус" data-en="Status">Статус</span><strong data-ua="Активний" data-en="Active">Активний</strong></li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+
+  <div class="section-title mt-5 mb-4">
+    <h2 class="h3 text-white mb-1">
+      <i class="fas fa-list-check me-2" style="color:#ff8e6e;"></i>
+      <span data-ua="Завдання, відкриття та стан" data-en="Mission, Discoveries, and Status">Завдання, відкриття та стан</span>
+    </h2>
+    <p class="text-light-emphasis mb-0"
+       data-ua="Ключові факти про місію ExoMars Trace Gas Orbiter"
+       data-en="Key facts about the ExoMars Trace Gas Orbiter mission">Ключові факти про місію ExoMars Trace Gas Orbiter</p>
+  </div>
+
+  <div class="row g-4">
+    <div class="col-lg-4">
+      <article class="info-card p-4 rounded-4 h-100">
+        <div class="info-icon mb-3"><i class="fas fa-bullseye"></i></div>
+        <h3 class="h5 text-white mb-3" data-ua="Для чого відправили" data-en="Why it was sent">Для чого відправили</h3>
+        <p class="text-light-emphasis mb-0" style="line-height:1.8;"
+           data-ua="Для вивчення походження домішок в атмосфері Марса (метану, водяної пари, інших газів), пошуку джерел метану, а також для випробування технології входу в атмосферу, спуску і посадки."
+           data-en="To study the origin of trace gases in the Martian atmosphere (methane, water vapor, other gases), search for methane sources, and test entry, descent, and landing technology.">
+          Для вивчення походження домішок в атмосфері Марса (метану, водяної пари, інших газів), пошуку джерел метану, а також для випробування технології входу в атмосферу, спуску і посадки.
+        </p>
+      </article>
+    </div>
+
+    <div class="col-lg-4">
+      <article class="info-card p-4 rounded-4 h-100">
+        <div class="info-icon mb-3"><i class="fas fa-flask"></i></div>
+        <h3 class="h5 text-white mb-3" data-ua="Наукові відкриття" data-en="Scientific Discoveries">Наукові відкриття</h3>
+        <p class="text-light-emphasis mb-0" style="line-height:1.8;"
+           data-ua="Досліджує природу метану в атмосфері Марса. 2 березня 2019 року CaSSIS сфотографував посадковий модуль InSight, його парашут і теплозахисний екран. Створив детальні карти розподілу газів в атмосфері. Виявив сезонні коливання метану. Досліджує взаємодію атмосфери з сонячним вітром."
+           data-en="Studies the nature of methane in the Martian atmosphere. On March 2, 2019, CaSSIS photographed the InSight lander, its parachute, and heat shield. Created detailed maps of gas distribution in the atmosphere. Discovered seasonal methane variations. Studies the interaction of the atmosphere with the solar wind.">
+          Досліджує природу метану в атмосфері Марса. 2 березня 2019 року CaSSIS сфотографував посадковий модуль InSight, його парашут і теплозахисний екран. Створив детальні карти розподілу газів в атмосфері. Виявив сезонні коливання метану. Досліджує взаємодію атмосфери з сонячним вітром.
+        </p>
+      </article>
+    </div>
+
+    <div class="col-lg-4">
+      <article class="info-card p-4 rounded-4 h-100">
+        <div class="info-icon mb-3"><i class="fas fa-satellite"></i></div>
+        <h3 class="h5 text-white mb-3" data-ua="Що з ним зараз" data-en="Where it is now">Що з ним зараз</h3>
+        <p class="text-light-emphasis mb-0" style="line-height:1.8;"
+           data-ua="ExoMars Trace Gas Orbiter продовжує активну роботу на орбіті Марса. Апарат використовується як ретранслятор для марсоходів і як науковий інструмент для дослідження атмосфери. Посадковий модуль «Скіапареллі» розбився при посадці у 2016 році."
+           data-en="ExoMars Trace Gas Orbiter continues active operations in Mars orbit. The spacecraft is used as a relay for rovers and as a scientific tool for studying the atmosphere. The Schiaparelli lander crashed during landing in 2016.">
+          ExoMars Trace Gas Orbiter продовжує активну роботу на орбіті Марса. Апарат використовується як ретранслятор для марсоходів і як науковий інструмент для дослідження атмосфери. Посадковий модуль «Скіапареллі» розбився при посадці у 2016 році.
+        </p>
+      </article>
+    </div>
+  </div>
+
+  <!-- ============================================================ -->
+  <!-- ===== 3D-МОДЕЛЬ EXOMARS TGO ===== -->
+  <!-- ============================================================ -->
+  <div class="section-title mt-5 mb-4">
+    <h2 class="h3 text-white mb-1">
+      <i class="fas fa-cube me-2" style="color:#ff8e6e;"></i>
+      <span data-ua="3D-модель ExoMars TGO" data-en="ExoMars TGO 3D Model">3D-модель ExoMars TGO</span>
+    </h2>
+    <p class="text-light-emphasis mb-0"
+       data-ua="Обертай модель мишкою або пальцем, щоб роздивитись апарат з усіх боків"
+       data-en="Rotate the model with your mouse or finger to view the spacecraft from all sides">
+      Обертай модель мишкою або пальцем, щоб роздивитись апарат з усіх боків
+    </p>
+  </div>
+
+  <div class="row">
+    <div class="col-12">
+      <div class="model-viewer-box model-viewer-mars rounded-4 overflow-hidden">
+        <model-viewer
+          src="TGO.glb"
+          alt="3D-модель космічного апарата ExoMars Trace Gas Orbiter"
+          camera-controls
+          auto-rotate
+          auto-rotate-delay="500"
+          rotation-per-second="25deg"
+          shadow-intensity="0.6"
+          exposure="1.1"
+          environment-image="neutral"
+          camera-orbit="45deg 65deg 2.5m"
+          min-camera-orbit="auto 0deg auto"
+          max-camera-orbit="auto 90deg auto"
+          ar
+          ar-modes="webxr scene-viewer quick-look"
+          poster-color="#2b1108"
+          reveal="auto">
+          <!-- Fallback, якщо браузер не підтримує model-viewer -->
+          <div slot="poster" class="model-poster">
+            <i class="fas fa-cube"></i>
+            <p data-ua="3D-модель недоступна" data-en="3D model unavailable">3D-модель недоступна</p>
+          </div>
+        </model-viewer>
+      </div>
+      <p class="model-hint mt-3 mb-0">
+        <i class="fas fa-hand-pointer me-1"></i>
+        <span data-ua="Крути, масштабуй, наближай — усе працює прямо в браузері"
+              data-en="Rotate, zoom, and pan — all works right in your browser">Крути, масштабуй, наближай — усе працює прямо в браузері</span>
+      </p>
+    </div>
+  </div>
+
+</div>
+
+<script src="govnishe.js"></script>
+</body>
+</html>

@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Surveyor · Details</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="govno.css">
+  <!-- 3D-модель (model-viewer) -->
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
+</head>
+<body class="detail-page">
+
+<!-- ===== ХЕДЕР ===== -->
+<header class="site-header">
+  <div class="container-fluid header-inner">
+    <a href="index.html" class="logo">
+      <i class="fas fa-rocket"></i>
+      <span>FiveCore<span class="logo-accent"></span></span>
+    </a>
+    <div class="header-actions">
+      <div class="lang-switch">
+        <button type="button" class="lang-btn active" data-lang="ua">UA</button>
+        <span class="lang-divider">|</span>
+        <button type="button" class="lang-btn" data-lang="en">EN</button>
+      </div>
+      <button type="button" class="btn-random btn-random-moon" id="randomMoon">
+        <i class="fas fa-moon"></i>
+        <span data-ua="Місяць" data-en="Moon">Місяць</span>
+      </button>
+      <button type="button" class="btn-random btn-random-mars" id="randomMars">
+        <i class="fas fa-planet-ringed"></i>
+        <span data-ua="Марс" data-en="Mars">Марс</span>
+      </button>
+      <button type="button" class="btn-random btn-random-deep" id="randomDeep">
+        <i class="fas fa-star"></i>
+        <span data-ua="Далекий космос" data-en="Deep Space">Далекий космос</span>
+      </button>
+      <a href="index.html" class="btn-home">
+        <i class="fas fa-house"></i>
+        <span data-ua="Головна" data-en="Home">Головна</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<div class="container py-5">
+  <a href="index.html" class="btn btn-outline-light btn-sm mb-4 rounded-pill">
+    <i class="fas fa-arrow-left me-1"></i>
+    <span data-ua="Назад до карток" data-en="Back to cards">Назад до карток</span>
+  </a>
+
+  <header class="text-center mb-5">
+    <h1 class="display-5 fw-bold text-white">
+      <i class="fas fa-robot me-2" style="color:#8ec9ff;"></i>
+      Surveyor
+    </h1>
+    <p class="lead text-light-emphasis"
+       data-ua="Автоматичні міжпланетні станції NASA"
+       data-en="NASA's robotic interplanetary stations">Автоматичні міжпланетні станції NASA</p>
+  </header>
+
+  <!-- Галерея -->
+  <div class="row g-3 mb-5">
+    <div class="col-md-6">
+      <div class="gallery-main rounded-4 overflow-hidden">
+        <img src="apollo4.jpg" alt="Surveyor on the Moon" class="w-100 h-100 object-fit-cover">
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="gallery-main rounded-4 overflow-hidden">
+        <img src="surveyor.jpg" alt="Surveyor spacecraft" class="w-100 h-100 object-fit-cover">
+      </div>
+    </div>
+  </div>
+
+  <!-- Загальна інформація та будова -->
+  <div class="row g-4">
+    <div class="col-lg-8">
+      <article class="info-card p-4 rounded-4">
+        <h3 class="h5 text-white mb-3">
+          <i class="fas fa-info-circle me-2" style="color:#8ec9ff;"></i>
+          <span data-ua="Загальна інформація та будова" data-en="General Information and Design">Загальна інформація та будова</span>
+        </h3>
+        <p class="text-light-emphasis mb-3" style="line-height:1.8;"
+           data-ua="Surveyor («Сервеєр-1» — «Сервеєр-7») — автоматичні міжпланетні станції, що використовувалися у безпілотній програмі NASA Surveyor у 1966–1968 рр. (5 із 7 апаратів здійснили успішну м'яку посадку)."
+           data-en="Surveyor (Surveyor 1 – Surveyor 7) — robotic interplanetary stations used in NASA's uncrewed Surveyor program in 1966–1968 (5 of 7 spacecraft achieved a successful soft landing).">
+          <strong class="text-white">Surveyor («Сервеєр-1» — «Сервеєр-7»)</strong> — автоматичні міжпланетні станції, що використовувалися у безпілотній програмі NASA Surveyor у 1966–1968 рр. (5 із 7 апаратів здійснили успішну м'яку посадку).
+        </p>
+        <p class="text-light-emphasis mb-3" style="line-height:1.8;"
+           data-ua="Триногий роботизований апарат масою близько 300 кг (після посадки). Для м'якого приземлення використовував радар висоти, великий твердопаливний гальмівний двигун та три менші рідинні двигуни для фінального вирівнювання."
+           data-en="A three-legged robotic vehicle weighing about 300 kg (after landing). For a soft touchdown, it used an altitude radar, a large solid-propellant braking engine, and three smaller liquid engines for final leveling.">
+          Триногий роботизований апарат масою близько 300 кг (після посадки). Для м'якого приземлення використовував радар висоти, великий твердопаливний гальмівний двигун та три менші рідинні двигуни для фінального вирівнювання.
+        </p>
+        <p class="text-light-emphasis mb-0" style="line-height:1.8;"
+           data-ua="Живився від сонячної панелі, мав панорамну телевізійну камеру, а пізніші моделі («Сервеєр-3, 5, 6, 7») — роботизовану руку-ковш для копання ґрунту та прилад для його хімічного аналізу."
+           data-en="It was powered by a solar panel, carried a panoramic television camera, and later models (Surveyor 3, 5, 6, 7) had a robotic scoop arm for digging soil and an instrument for its chemical analysis.">
+          Живився від сонячної панелі, мав панорамну телевізійну камеру, а пізніші моделі («Сервеєр-3, 5, 6, 7») — роботизовану руку-ковш для копання ґрунту та прилад для його хімічного аналізу.
+        </p>
+      </article>
+    </div>
+
+    <!-- Характеристики -->
+    <div class="col-lg-4">
+      <aside class="info-card p-4 rounded-4 h-100">
+        <h3 class="h5 text-white mb-3">
+          <i class="fas fa-cogs me-2" style="color:#8ec9ff;"></i>
+          <span data-ua="Характеристики" data-en="Specifications">Характеристики</span>
+        </h3>
+        <ul class="spec-list list-unstyled mb-0">
+          <li><span data-ua="Назва" data-en="Name">Назва</span><strong>Surveyor 1–7</strong></li>
+          <li><span data-ua="Роки" data-en="Years">Роки</span><strong>1966–1968</strong></li>
+          <li><span data-ua="Успішних посадок" data-en="Successful landings">Успішних посадок</span><strong data-ua="5 із 7" data-en="5 of 7">5 із 7</strong></li>
+          <li><span data-ua="Маса" data-en="Mass">Маса</span><strong>~300 kg</strong></li>
+          <li><span data-ua="Опори" data-en="Legs">Опори</span><strong data-ua="3 ноги" data-en="3 legs">3 ноги</strong></li>
+          <li><span data-ua="Живлення" data-en="Power">Живлення</span><strong data-ua="Сонячна панель" data-en="Solar panel">Сонячна панель</strong></li>
+          <li><span data-ua="Обладнання" data-en="Equipment">Обладнання</span><strong data-ua="Камера, рука-ковш" data-en="Camera, scoop arm">Камера, рука-ковш</strong></li>
+          <li><span data-ua="Статус" data-en="Status">Статус</span><strong data-ua="Залишились на Місяці" data-en="Remain on the Moon">Залишились на Місяці</strong></li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+
+  <!-- Блок: Завдання, відкриття та сучасний стан -->
+  <div class="section-title mt-5 mb-4">
+    <h2 class="h3 text-white mb-1">
+      <i class="fas fa-list-check me-2" style="color:#8ec9ff;"></i>
+      <span data-ua="Завдання, відкриття та сучасний стан" data-en="Mission, Discoveries, and Current Status">Завдання, відкриття та сучасний стан</span>
+    </h2>
+    <p class="text-light-emphasis mb-0"
+       data-ua="Ключові факти про місію Surveyor"
+       data-en="Key facts about the Surveyor mission">Ключові факти про місію Surveyor</p>
+  </div>
+
+  <div class="row g-4">
+
+    <div class="col-lg-4">
+      <article class="info-card p-4 rounded-4 h-100">
+        <div class="info-icon mb-3"><i class="fas fa-bullseye"></i></div>
+        <h3 class="h5 text-white mb-3" data-ua="Для чого відправили" data-en="Why it was sent">Для чого відправили</h3>
+        <p class="text-light-emphasis mb-0" style="line-height:1.8;"
+           data-ua="Для детальної розвідки перед польотами людей: потрібно було відпрацювати технологію м'якої посадки, вивчити рельєф майбутніх місць висадки та перевірити, чи не провалиться важкий корабель «Аполлон» у товстий шар місячного пилу."
+           data-en="For detailed reconnaissance before human flights: it was necessary to master soft-landing technology, study the terrain of future landing sites, and check whether the heavy Apollo spacecraft would sink into a thick layer of lunar dust.">
+          Для детальної розвідки перед польотами людей: потрібно було відпрацювати технологію м'якої посадки, вивчити рельєф майбутніх місць висадки та перевірити, чи не провалиться важкий корабель «Аполлон» у товстий шар місячного пилу.
+        </p>
+      </article>
+    </div>
+
+    <div class="col-lg-4">
+      <article class="info-card p-4 rounded-4 h-100">
+        <div class="info-icon mb-3"><i class="fas fa-flask"></i></div>
+        <h3 class="h5 text-white mb-3" data-ua="Наукові відкриття" data-en="Scientific Discoveries">Наукові відкриття</h3>
+        <p class="text-light-emphasis mb-0" style="line-height:1.8;"
+           data-ua="Довели, що місячний ґрунт (реголіт) досить твердий і безпечно витримає вагу пілотованого корабля. Передали на Землю понад 87 000 знімків поверхні та вперше провели хімічний аналіз ґрунту прямо на Місяці, підтвердивши його базальтову (вулканічну) природу."
+           data-en="Proved that lunar soil (regolith) is firm enough to safely support the weight of a crewed spacecraft. Transmitted over 87,000 surface images to Earth and performed the first chemical analysis of soil directly on the Moon, confirming its basaltic (volcanic) nature.">
+          Довели, що місячний ґрунт (реголіт) досить твердий і безпечно витримає вагу пілотованого корабля. Передали на Землю понад 87 000 знімків поверхні та вперше провели хімічний аналіз ґрунту прямо на Місяці, підтвердивши його базальтову (вулканічну) природу.
+        </p>
+      </article>
+    </div>
+
+    <div class="col-lg-4">
+      <article class="info-card p-4 rounded-4 h-100">
+        <div class="info-icon mb-3"><i class="fas fa-moon"></i></div>
+        <h3 class="h5 text-white mb-3" data-ua="Що з ним зараз" data-en="Where it is now">Що з ним зараз</h3>
+        <p class="text-light-emphasis mb-0" style="line-height:1.8;"
+           data-ua="Усі 5 роботів, що успішно сіли («Сервеєр-1, 3, 5, 6, 7»), досі залишаються на Місяці. А в листопаді 1969 року екіпаж «Аполлона-12» сів за 180 метрів від «Сервеєра-3», підійшов до нього, демонтував його телекамеру та привіз на Землю для вивчення впливу тривалого перебування в космосі."
+           data-en="All 5 successfully landed robots (Surveyor 1, 3, 5, 6, 7) remain on the Moon. In November 1969, the Apollo 12 crew landed 180 meters from Surveyor 3, approached it, removed its television camera, and brought it to Earth to study the effects of long-term exposure in space.">
+          Усі 5 роботів, що успішно сіли («Сервеєр-1, 3, 5, 6, 7»), досі залишаються на Місяці. А в листопаді 1969 року екіпаж «Аполлона-12» сів за 180 метрів від «Сервеєра-3», підійшов до нього, демонтував його телекамеру та привіз на Землю для вивчення впливу тривалого перебування в космосі.
+        </p>
+      </article>
+    </div>
+
+  </div>
+
+  <!-- ============================================================ -->
+  <!-- ===== 3D-МОДЕЛЬ SURVEYOR ===== -->
+  <!-- ============================================================ -->
+  <div class="section-title mt-5 mb-4">
+    <h2 class="h3 text-white mb-1">
+      <i class="fas fa-cube me-2" style="color:#8ec9ff;"></i>
+      <span data-ua="3D-модель Surveyor" data-en="Surveyor 3D Model">3D-модель Surveyor</span>
+    </h2>
+    <p class="text-light-emphasis mb-0"
+       data-ua="Обертай модель мишкою або пальцем, щоб роздивитись апарат з усіх боків"
+       data-en="Rotate the model with your mouse or finger to view the spacecraft from all sides">
+      Обертай модель мишкою або пальцем, щоб роздивитись апарат з усіх боків
+    </p>
+  </div>
+
+  <div class="row">
+    <div class="col-12">
+      <div class="model-viewer-box model-viewer-moon rounded-4 overflow-hidden">
+        <model-viewer
+          src="surveyor.glb"
+          alt="3D-модель космічного апарата Surveyor"
+          camera-controls
+          auto-rotate
+          auto-rotate-delay="500"
+          rotation-per-second="25deg"
+          shadow-intensity="0.6"
+          exposure="1.1"
+          environment-image="neutral"
+          camera-orbit="45deg 65deg 2.5m"
+          min-camera-orbit="auto 0deg auto"
+          max-camera-orbit="auto 90deg auto"
+          ar
+          ar-modes="webxr scene-viewer quick-look"
+          poster-color="#1a2b4a"
+          reveal="auto">
+          <!-- Fallback, якщо браузер не підтримує model-viewer -->
+          <div slot="poster" class="model-poster">
+            <i class="fas fa-cube"></i>
+            <p data-ua="3D-модель недоступна" data-en="3D model unavailable">3D-модель недоступна</p>
+          </div>
+        </model-viewer>
+      </div>
+      <p class="model-hint mt-3 mb-0">
+        <i class="fas fa-hand-pointer me-1"></i>
+        <span data-ua="Крути, масштабуй, наближай — усе працює прямо в браузері"
+              data-en="Rotate, zoom, and pan — all works right in your browser">Крути, масштабуй, наближай — усе працює прямо в браузері</span>
+      </p>
+    </div>
+  </div>
+
+</div>
+
+<script src="govnishe.js"></script>
+</body>
+</html>

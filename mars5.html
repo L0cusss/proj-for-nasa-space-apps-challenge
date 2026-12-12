@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mars Reconnaissance Orbiter · Details</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="govno.css">
+  <!-- 3D-модель (model-viewer) -->
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
+</head>
+<body class="detail-page mars-detail-page">
+
+<header class="site-header">
+  <div class="container-fluid header-inner">
+    <a href="index.html" class="logo">
+      <i class="fas fa-rocket"></i>
+      <span>FiveCore<span class="logo-accent"></span></span>
+    </a>
+    <div class="header-actions">
+      <div class="lang-switch">
+        <button type="button" class="lang-btn active" data-lang="ua">UA</button>
+        <span class="lang-divider">|</span>
+        <button type="button" class="lang-btn" data-lang="en">EN</button>
+      </div>
+      <button type="button" class="btn-random btn-random-moon" id="randomMoon">
+        <i class="fas fa-moon"></i>
+        <span data-ua="Місяць" data-en="Moon">Місяць</span>
+      </button>
+      <button type="button" class="btn-random btn-random-mars" id="randomMars">
+        <i class="fas fa-planet-ringed"></i>
+        <span data-ua="Марс" data-en="Mars">Марс</span>
+      </button>
+      <button type="button" class="btn-random btn-random-deep" id="randomDeep">
+        <i class="fas fa-star"></i>
+        <span data-ua="Далекий космос" data-en="Deep Space">Далекий космос</span>
+      </button>
+      <a href="index.html" class="btn-home">
+        <i class="fas fa-house"></i>
+        <span data-ua="Головна" data-en="Home">Головна</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<div class="container py-5">
+  <a href="index.html" class="btn btn-outline-light btn-sm mb-4 rounded-pill">
+    <i class="fas fa-arrow-left me-1"></i>
+    <span data-ua="Назад до карток" data-en="Back to cards">Назад до карток</span>
+  </a>
+
+  <header class="text-center mb-5">
+    <h1 class="display-5 fw-bold text-white">
+      <i class="fas fa-satellite-dish me-2" style="color:#ff8e6e;"></i>
+      Mars Reconnaissance Orbiter
+    </h1>
+    <p class="lead text-light-emphasis"
+       data-ua="Багатофункціональна станція NASA на орбіті Марса"
+       data-en="NASA's multipurpose spacecraft in Mars orbit">Багатофункціональна станція NASA на орбіті Марса</p>
+  </header>
+
+  <div class="row g-3 mb-5">
+    <div class="col-md-8">
+      <div class="gallery-main rounded-4 overflow-hidden">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRILHcMWAGY1P5kRgtFZfxaKj5HdM02XfAnCQ3BOHkp-w&s=10" alt="Mars Reconnaissance Orbiter" class="w-100 h-100 object-fit-cover">
+      </div>
+    </div>
+    <div class="col-md-4 d-flex flex-column gap-3">
+      <div class="gallery-thumb rounded-4 overflow-hidden flex-fill">
+        <img src="https://www.asi.it/wp-content/uploads/2019/03/158298main_mro-20060919-browse-640x555.jpg" alt="MRO spacecraft" class="w-100 h-100 object-fit-cover">
+      </div>
+      <div class="gallery-thumb rounded-4 overflow-hidden flex-fill">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnefqCvHURhSD3rj2oQkilJFIlc0JTUhM0_4G7rGPt9p_7fYkkV76lERN8&s=10" alt="MRO image of Mars" class="w-100 h-100 object-fit-cover">
+      </div>
+    </div>
+  </div>
+
+  <div class="row g-4">
+    <div class="col-lg-8">
+      <article class="info-card p-4 rounded-4">
+        <h3 class="h5 text-white mb-3">
+          <i class="fas fa-info-circle me-2" style="color:#ff8e6e;"></i>
+          <span data-ua="Загальна інформація" data-en="General Information">Загальна інформація</span>
+        </h3>
+        <p class="text-light-emphasis mb-3" style="line-height:1.8;"
+           data-ua="Mars Reconnaissance Orbiter (MRO) — багатофункціональна автоматична міжпланетна станція NASA. Запущена 12 серпня 2005 року з космодрому на мисі Канаверал за допомогою ракети-носія Atlas V. 10 березня 2006 року станція досягла Марса і почала серію маневрів, щоб за допомогою аеродинамічного гальмування зайняти потрібну орбіту. Орбітальні маневри, різні перевірки та калібрування обладнання завершилися у листопаді 2006 року, після чого станція розпочала роботу."
+           data-en="Mars Reconnaissance Orbiter (MRO) is a NASA multipurpose interplanetary station. It was launched on August 12, 2005 from Cape Canaveral by an Atlas V rocket. On March 10, 2006, the station reached Mars and began a series of maneuvers to enter the desired orbit using aerobraking. Orbital maneuvers, various checks, and instrument calibration were completed in November 2006, after which the station began operations.">
+          <strong class="text-white">Mars Reconnaissance Orbiter (MRO)</strong> — багатофункціональна автоматична міжпланетна станція NASA. Запущена 12 серпня 2005 року з космодрому на мисі Канаверал за допомогою ракети-носія Atlas V. 10 березня 2006 року станція досягла Марса і почала серію маневрів, щоб за допомогою аеродинамічного гальмування зайняти потрібну орбіту. Орбітальні маневри, різні перевірки та калібрування обладнання завершилися у листопаді 2006 року, після чого станція розпочала роботу.
+        </p>
+        <p class="text-light-emphasis mb-3" style="line-height:1.8;"
+           data-ua="19 жовтня 2014 року MRO передав зображення комети C/2013 A1 (Сайдинг Спрінг). Зображення високої роздільної здатності були отримані камерою HiRISE на відстані в 138 000 км. Масштаб зображення становить 138 м на один піксель."
+           data-en="On October 19, 2014, MRO transmitted images of comet C/2013 A1 (Siding Spring). High-resolution images were obtained by the HiRISE camera at a distance of 138,000 km. The image scale is 138 m per pixel.">
+          19 жовтня 2014 року MRO передав зображення комети C/2013 A1 (Сайдинг Спрінг). Зображення високої роздільної здатності були отримані камерою HiRISE на відстані в 138 000 км. Масштаб зображення становить 138 м на один піксель.
+        </p>
+        <p class="text-light-emphasis mb-0" style="line-height:1.8;"
+           data-ua="9 червня 2015 року MRO виявив на поверхні Марса поклади скла. Це перші подібні поклади, коли-небудь знайдені на Марсі. Скло виявлено в кількох древніх ударних кратерах, зокрема в кратері Харгрейвс (діаметр 68 км) на території Нілі. У вересні 2015 року в журналі Nature Geoscience були опубліковані результати дослідження знімків, отриманих з MRO, що проводилося вченими з Технологічного інституту Джорджії під керівництвом астронома Луджендри Оджхи. Вчені зробили висновок, що темні смуги, що з'являються на поверхні планети в теплу пору року і схожі на відкладення солей, можуть утворюватися на місці періодичних потоків води в рідкому стані."
+           data-en="On June 9, 2015, MRO discovered glass deposits on the Martian surface. These are the first such deposits ever found on Mars. The glass was found in several ancient impact craters, including Hargraves Crater (68 km diameter) in the Nili region. In September 2015, the journal Nature Geoscience published the results of a study of images obtained from MRO, conducted by scientists from the Georgia Institute of Technology under the leadership of astronomer Lujendra Ojha. The scientists concluded that the dark streaks appearing on the planet's surface during the warm season, resembling salt deposits, may form in places of periodic flows of liquid water.">
+          9 червня 2015 року MRO виявив на поверхні Марса поклади скла. Це перші подібні поклади, коли-небудь знайдені на Марсі. Скло виявлено в кількох древніх ударних кратерах, зокрема в кратері Харгрейвс (діаметр 68 км) на території Нілі. У вересні 2015 року в журналі Nature Geoscience були опубліковані результати дослідження знімків, отриманих з MRO, що проводилося вченими з Технологічного інституту Джорджії під керівництвом астронома Луджендри Оджхи. Вчені зробили висновок, що темні смуги, що з'являються на поверхні планети в теплу пору року і схожі на відкладення солей, можуть утворюватися на місці періодичних потоків води в рідкому стані.
+        </p>
+      </article>
+    </div>
+
+    <div class="col-lg-4">
+      <aside class="info-card p-4 rounded-4 h-100">
+        <h3 class="h5 text-white mb-3">
+          <i class="fas fa-cogs me-2" style="color:#ff8e6e;"></i>
+          <span data-ua="Характеристики" data-en="Specifications">Характеристики</span>
+        </h3>
+        <ul class="spec-list list-unstyled mb-0">
+          <li><span data-ua="Назва" data-en="Name">Назва</span><strong>Mars Reconnaissance Orbiter</strong></li>
+          <li><span data-ua="Країна" data-en="Country">Країна</span><strong data-ua="США (NASA)" data-en="USA (NASA)">США (NASA)</strong></li>
+          <li><span data-ua="Запуск" data-en="Launch">Запуск</span><strong>2005</strong></li>
+          <li><span data-ua="Прибуття" data-en="Arrival">Прибуття</span><strong>2006</strong></li>
+          <li><span data-ua="Ракета-носій" data-en="Launch vehicle">Ракета-носій</span><strong>Atlas V</strong></li>
+          <li><span data-ua="Камера" data-en="Camera">Камера</span><strong>HiRISE</strong></li>
+          <li><span data-ua="Роздільна здатність" data-en="Resolution">Роздільна здатність</span><strong>0.3 m/pixel</strong></li>
+          <li><span data-ua="Статус" data-en="Status">Статус</span><strong data-ua="Активний" data-en="Active">Активний</strong></li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+
+  <div class="section-title mt-5 mb-4">
+    <h2 class="h3 text-white mb-1">
+      <i class="fas fa-list-check me-2" style="color:#ff8e6e;"></i>
+      <span data-ua="Завдання, відкриття та стан" data-en="Mission, Discoveries, and Status">Завдання, відкриття та стан</span>
+    </h2>
+    <p class="text-light-emphasis mb-0"
+       data-ua="Ключові факти про місію Mars Reconnaissance Orbiter"
+       data-en="Key facts about the Mars Reconnaissance Orbiter mission">Ключові факти про місію Mars Reconnaissance Orbiter</p>
+  </div>
+
+  <div class="row g-4">
+    <div class="col-lg-4">
+      <article class="info-card p-4 rounded-4 h-100">
+        <div class="info-icon mb-3"><i class="fas fa-bullseye"></i></div>
+        <h3 class="h5 text-white mb-3" data-ua="Для чого відправили" data-en="Why it was sent">Для чого відправили</h3>
+        <p class="text-light-emphasis mb-0" style="line-height:1.8;"
+           data-ua="Для високодетального картографування поверхні Марса, пошуку води та льоду, дослідження мінералогії, а також для забезпечення зв'язку з марсоходами та посадковими модулями на поверхні."
+           data-en="For high-detail mapping of the Martian surface, searching for water and ice, studying mineralogy, and providing communications with rovers and landers on the surface.">
+          Для високодетального картографування поверхні Марса, пошуку води та льоду, дослідження мінералогії, а також для забезпечення зв'язку з марсоходами та посадковими модулями на поверхні.
+        </p>
+      </article>
+    </div>
+
+    <div class="col-lg-4">
+      <article class="info-card p-4 rounded-4 h-100">
+        <div class="info-icon mb-3"><i class="fas fa-flask"></i></div>
+        <h3 class="h5 text-white mb-3" data-ua="Наукові відкриття" data-en="Scientific Discoveries">Наукові відкриття</h3>
+        <p class="text-light-emphasis mb-0" style="line-height:1.8;"
+           data-ua="Виявив поклади скла в древніх кратерах (2015). Сфотографував сходження кам'яної лавини в каньйоні Марса (2015). У 2023 році NASA представило відео поверхні Марса у 4K, змонтоване з фотографій HiRISE. У 2024 році разом з Mars Express сфотографував засніжений ландшафт біля південного полюса. 2 лютого 2025 року зафіксував загадкову квадратну структуру розміром 235 м, схожу на піраміду."
+           data-en="Discovered glass deposits in ancient craters (2015). Photographed a rock avalanche in a Martian canyon (2015). In 2023, NASA released a 4K video of the Martian surface assembled from HiRISE images. In 2024, together with Mars Express, photographed a snowy landscape near the south pole. On February 2, 2025, captured a mysterious square structure 235 m across, resembling a pyramid.">
+          Виявив поклади скла в древніх кратерах (2015). Сфотографував сходження кам'яної лавини в каньйоні Марса (2015). У 2023 році NASA представило відео поверхні Марса у 4K, змонтоване з фотографій HiRISE. У 2024 році разом з Mars Express сфотографував засніжений ландшафт біля південного полюса. 2 лютого 2025 року зафіксував загадкову квадратну структуру розміром 235 м, схожу на піраміду.
+        </p>
+      </article>
+    </div>
+
+    <div class="col-lg-4">
+      <article class="info-card p-4 rounded-4 h-100">
+        <div class="info-icon mb-3"><i class="fas fa-satellite"></i></div>
+        <h3 class="h5 text-white mb-3" data-ua="Що з ним зараз" data-en="Where it is now">Що з ним зараз</h3>
+        <p class="text-light-emphasis mb-0" style="line-height:1.8;"
+           data-ua="MRO продовжує активну роботу на орбіті Марса. Апарат використовується як ретранслятор для марсоходів і як науковий інструмент для картографування поверхні. Камера HiRISE може виявляти об'єкти розміром до 30 см. Продовжує передавати унікальні знімки Марса."
+           data-en="MRO continues active operations in Mars orbit. The spacecraft is used as a relay for rovers and as a scientific tool for mapping the surface. The HiRISE camera can detect objects as small as 30 cm. It continues to transmit unique images of Mars.">
+          MRO продовжує активну роботу на орбіті Марса. Апарат використовується як ретранслятор для марсоходів і як науковий інструмент для картографування поверхні. Камера HiRISE може виявляти об'єкти розміром до 30 см. Продовжує передавати унікальні знімки Марса.
+        </p>
+      </article>
+    </div>
+  </div>
+
+  <!-- ============================================================ -->
+  <!-- ===== 3D-МОДЕЛЬ MRO ===== -->
+  <!-- ============================================================ -->
+  <div class="section-title mt-5 mb-4">
+    <h2 class="h3 text-white mb-1">
+      <i class="fas fa-cube me-2" style="color:#ff8e6e;"></i>
+      <span data-ua="3D-модель Mars Reconnaissance Orbiter" data-en="Mars Reconnaissance Orbiter 3D Model">3D-модель Mars Reconnaissance Orbiter</span>
+    </h2>
+    <p class="text-light-emphasis mb-0"
+       data-ua="Обертай модель мишкою або пальцем, щоб роздивитись апарат з усіх боків"
+       data-en="Rotate the model with your mouse or finger to view the spacecraft from all sides">
+      Обертай модель мишкою або пальцем, щоб роздивитись апарат з усіх боків
+    </p>
+  </div>
+
+  <div class="row">
+    <div class="col-12">
+      <div class="model-viewer-box model-viewer-mars rounded-4 overflow-hidden">
+        <model-viewer
+          src="MRO.glb"
+          alt="3D-модель космічного апарата Mars Reconnaissance Orbiter"
+          camera-controls
+          auto-rotate
+          auto-rotate-delay="500"
+          rotation-per-second="25deg"
+          shadow-intensity="0.6"
+          exposure="1.1"
+          environment-image="neutral"
+          camera-orbit="45deg 65deg 2.5m"
+          min-camera-orbit="auto 0deg auto"
+          max-camera-orbit="auto 90deg auto"
+          ar
+          ar-modes="webxr scene-viewer quick-look"
+          poster-color="#2b1108"
+          reveal="auto">
+          <!-- Fallback, якщо браузер не підтримує model-viewer -->
+          <div slot="poster" class="model-poster">
+            <i class="fas fa-cube"></i>
+            <p data-ua="3D-модель недоступна" data-en="3D model unavailable">3D-модель недоступна</p>
+          </div>
+        </model-viewer>
+      </div>
+      <p class="model-hint mt-3 mb-0">
+        <i class="fas fa-hand-pointer me-1"></i>
+        <span data-ua="Крути, масштабуй, наближай — усе працює прямо в браузері"
+              data-en="Rotate, zoom, and pan — all works right in your browser">Крути, масштабуй, наближай — усе працює прямо в браузері</span>
+      </p>
+    </div>
+  </div>
+
+</div>
+
+<script src="govnishe.js"></script>
+</body>
+</html>

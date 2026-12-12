@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mars Odyssey · Details</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="govno.css">
+  <!-- 3D-модель (model-viewer) -->
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
+</head>
+<body class="detail-page mars-detail-page">
+
+<header class="site-header">
+  <div class="container-fluid header-inner">
+    <a href="index.html" class="logo">
+      <i class="fas fa-rocket"></i>
+      <span>FiveCore<span class="logo-accent"></span></span>
+    </a>
+    <div class="header-actions">
+      <div class="lang-switch">
+        <button type="button" class="lang-btn active" data-lang="ua">UA</button>
+        <span class="lang-divider">|</span>
+        <button type="button" class="lang-btn" data-lang="en">EN</button>
+      </div>
+      <button type="button" class="btn-random btn-random-moon" id="randomMoon">
+        <i class="fas fa-moon"></i>
+        <span data-ua="Місяць" data-en="Moon">Місяць</span>
+      </button>
+      <button type="button" class="btn-random btn-random-mars" id="randomMars">
+        <i class="fas fa-planet-ringed"></i>
+        <span data-ua="Марс" data-en="Mars">Марс</span>
+      </button>
+      <button type="button" class="btn-random btn-random-deep" id="randomDeep">
+        <i class="fas fa-star"></i>
+        <span data-ua="Далекий космос" data-en="Deep Space">Далекий космос</span>
+      </button>
+      <a href="index.html" class="btn-home">
+        <i class="fas fa-house"></i>
+        <span data-ua="Головна" data-en="Home">Головна</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<div class="container py-5">
+  <a href="index.html" class="btn btn-outline-light btn-sm mb-4 rounded-pill">
+    <i class="fas fa-arrow-left me-1"></i>
+    <span data-ua="Назад до карток" data-en="Back to cards">Назад до карток</span>
+  </a>
+
+  <header class="text-center mb-5">
+    <h1 class="display-5 fw-bold text-white">
+      <i class="fas fa-satellite me-2" style="color:#ff8e6e;"></i>
+      Mars Odyssey
+    </h1>
+    <p class="lead text-light-emphasis"
+       data-ua="Орбітальний апарат NASA, що досліджує Марс з 2001 року"
+       data-en="NASA orbiter studying Mars since 2001">Орбітальний апарат NASA, що досліджує Марс з 2001 року</p>
+  </header>
+
+  <div class="row g-3 mb-5">
+    <div class="col-md-8">
+      <div class="gallery-main rounded-4 overflow-hidden">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjlEQExhDCofsl3q_sk1rqWJuC9LLoBONHzf-CcGsnX3aoY6nBIBj6Xwk&s=10" alt="Mars Odyssey" class="w-100 h-100 object-fit-cover">
+      </div>
+    </div>
+    <div class="col-md-4 d-flex flex-column gap-3">
+      <div class="gallery-thumb rounded-4 overflow-hidden flex-fill">
+        <img src="https://cdn.mos.cms.futurecdn.net/KMGk5tAif8UnpsKPxAh2pR.jpg.webp" alt="Mars Odyssey spacecraft" class="w-100 h-100 object-fit-cover">
+      </div>
+      <div class="gallery-thumb rounded-4 overflow-hidden flex-fill">
+        <img src="https://scitechdaily.com/images/NASAs-Odyssey-Orbiter-Over-Mars.jpg" alt="Mars Odyssey panorama" class="w-100 h-100 object-fit-cover">
+      </div>
+    </div>
+  </div>
+
+  <div class="row g-4">
+    <div class="col-lg-8">
+      <article class="info-card p-4 rounded-4">
+        <h3 class="h5 text-white mb-3">
+          <i class="fas fa-info-circle me-2" style="color:#ff8e6e;"></i>
+          <span data-ua="Загальна інформація" data-en="General Information">Загальна інформація</span>
+        </h3>
+        <p class="text-light-emphasis mb-3" style="line-height:1.8;"
+           data-ua="Mars Odyssey — діючий орбітальний апарат NASA, який досліджує Марс. Головна задача, що стоїть перед апаратом, полягає у вивченні геологічної будови планети і пошуку мінералів. КА був запущений 7 квітня 2001 року ракетою-носієм «Дельта-2». 24 жовтня 2001 року Mars Odyssey прибув на навколомарсіанську орбіту."
+           data-en="Mars Odyssey is an active NASA orbiter studying Mars. Its main task is to study the planet's geological structure and search for minerals. The spacecraft was launched on April 7, 2001 by a Delta II rocket. On October 24, 2001, Mars Odyssey arrived in Mars orbit.">
+          <strong class="text-white">Mars Odyssey</strong> — діючий орбітальний апарат NASA, який досліджує Марс. Головна задача, що стоїть перед апаратом, полягає у вивченні геологічної будови планети і пошуку мінералів. КА був запущений 7 квітня 2001 року ракетою-носієм «Дельта-2». 24 жовтня 2001 року Mars Odyssey прибув на навколомарсіанську орбіту.
+        </p>
+        <p class="text-light-emphasis mb-3" style="line-height:1.8;"
+           data-ua="КА вдалося отримати дані, що свідчать про великі запаси води на Марсі. Мабуть, в деяких областях на глибині 45 см залягає порода, що складається із замерзлої води на 70 % за обсягом. Вивчення марсіанського водяного льоду продовжив КА «Фенікс», який сів на поверхню планети 25 травня 2008 року."
+           data-en="The spacecraft obtained data indicating large water reserves on Mars. In some areas, at a depth of 45 cm, there may be rock consisting of 70% frozen water by volume. The study of Martian water ice was continued by the Phoenix lander, which touched down on May 25, 2008.">
+          КА вдалося отримати дані, що свідчать про великі запаси води на Марсі. Мабуть, в деяких областях на глибині 45 см залягає порода, що складається із замерзлої води на 70 % за обсягом. Вивчення марсіанського водяного льоду продовжив КА «Фенікс», який сів на поверхню планети 25 травня 2008 року.
+        </p>
+        <p class="text-light-emphasis mb-0" style="line-height:1.8;"
+           data-ua="Mars Odyssey використовувався як ретранслятор для передачі інформації з марсоходу «Спіріт» та використовується досі для забезпечення зв'язку з марсоходом «Оппортьюніті». У липні 2012 року орбіта КА була скорегована для передачі інформації від нового марсохода «К'юріосіті»."
+           data-en="Mars Odyssey was used as a relay for transmitting information from the Spirit rover and is still used to provide communications with the Opportunity rover. In July 2012, the spacecraft's orbit was adjusted to relay information from the new Curiosity rover.">
+          Mars Odyssey використовувався як ретранслятор для передачі інформації з марсоходу «Спіріт» та використовується досі для забезпечення зв'язку з марсоходом «Оппортьюніті». У липні 2012 року орбіта КА була скорегована для передачі інформації від нового марсохода «К'юріосіті».
+        </p>
+      </article>
+    </div>
+
+    <div class="col-lg-4">
+      <aside class="info-card p-4 rounded-4 h-100">
+        <h3 class="h5 text-white mb-3">
+          <i class="fas fa-cogs me-2" style="color:#ff8e6e;"></i>
+          <span data-ua="Характеристики" data-en="Specifications">Характеристики</span>
+        </h3>
+        <ul class="spec-list list-unstyled mb-0">
+          <li><span data-ua="Назва" data-en="Name">Назва</span><strong>Mars Odyssey</strong></li>
+          <li><span data-ua="Країна" data-en="Country">Країна</span><strong data-ua="США (NASA)" data-en="USA (NASA)">США (NASA)</strong></li>
+          <li><span data-ua="Запуск" data-en="Launch">Запуск</span><strong>2001</strong></li>
+          <li><span data-ua="Стартова маса" data-en="Launch mass">Стартова маса</span><strong>725 kg</strong></li>
+          <li><span data-ua="Суха маса" data-en="Dry mass">Суха маса</span><strong>331.8 kg</strong></li>
+          <li><span data-ua="Наукове обладнання" data-en="Scientific equipment">Наукове обладнання</span><strong>44.5 kg</strong></li>
+          <li><span data-ua="Розміри" data-en="Dimensions">Розміри</span><strong>2.2 × 2.6 × 1.7 m</strong></li>
+          <li><span data-ua="Статус" data-en="Status">Статус</span><strong data-ua="Активний" data-en="Active">Активний</strong></li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+
+  <div class="section-title mt-5 mb-4">
+    <h2 class="h3 text-white mb-1">
+      <i class="fas fa-list-check me-2" style="color:#ff8e6e;"></i>
+      <span data-ua="Завдання, відкриття та стан" data-en="Mission, Discoveries, and Status">Завдання, відкриття та стан</span>
+    </h2>
+    <p class="text-light-emphasis mb-0"
+       data-ua="Ключові факти про місію Mars Odyssey"
+       data-en="Key facts about the Mars Odyssey mission">Ключові факти про місію Mars Odyssey</p>
+  </div>
+
+  <div class="row g-4">
+    <div class="col-lg-4">
+      <article class="info-card p-4 rounded-4 h-100">
+        <div class="info-icon mb-3"><i class="fas fa-bullseye"></i></div>
+        <h3 class="h5 text-white mb-3" data-ua="Для чого відправили" data-en="Why it was sent">Для чого відправили</h3>
+        <p class="text-light-emphasis mb-0" style="line-height:1.8;"
+           data-ua="Для вивчення геологічної будови Марса і пошуку мінералів, а також для картографування розподілу води та льоду на планеті."
+           data-en="To study the geological structure of Mars and search for minerals, as well as to map the distribution of water and ice on the planet.">
+          Для вивчення геологічної будови Марса і пошуку мінералів, а також для картографування розподілу води та льоду на планеті.
+        </p>
+      </article>
+    </div>
+
+    <div class="col-lg-4">
+      <article class="info-card p-4 rounded-4 h-100">
+        <div class="info-icon mb-3"><i class="fas fa-flask"></i></div>
+        <h3 class="h5 text-white mb-3" data-ua="Наукові відкриття" data-en="Scientific Discoveries">Наукові відкриття</h3>
+        <p class="text-light-emphasis mb-0" style="line-height:1.8;"
+           data-ua="Виявив великі запаси водяного льоду під поверхнею Марса (до 70 % за обсягом на глибині 45 см). Створив карту розподілу хімічних елементів і мінералів. 28 листопада 2023 року вперше в історії зафіксував панорамні види Марса з вигнутим горизонтом і вершиною вулкану Арсія Монс над хмарами водяного льоду."
+           data-en="Discovered large reserves of water ice beneath the Martian surface (up to 70% by volume at a depth of 45 cm). Created a map of the distribution of chemical elements and minerals. On November 28, 2023, it captured the first-ever panoramic views of Mars showing a curved horizon and the peak of Arsia Mons volcano above water-ice clouds.">
+          Виявив великі запаси водяного льоду під поверхнею Марса (до 70 % за обсягом на глибині 45 см). Створив карту розподілу хімічних елементів і мінералів. 28 листопада 2023 року вперше в історії зафіксував панорамні види Марса з вигнутим горизонтом і вершиною вулкану Арсія Монс над хмарами водяного льоду.
+        </p>
+      </article>
+    </div>
+
+    <div class="col-lg-4">
+      <article class="info-card p-4 rounded-4 h-100">
+        <div class="info-icon mb-3"><i class="fas fa-satellite"></i></div>
+        <h3 class="h5 text-white mb-3" data-ua="Що з ним зараз" data-en="Where it is now">Що з ним зараз</h3>
+        <p class="text-light-emphasis mb-0" style="line-height:1.8;"
+           data-ua="Mars Odyssey перебуває на орбіті Марса понад 22 роки. Апарат використовується як ретранслятор для зв'язку з марсоходами. У 2012 році був переключений на запасний комплект обладнання через проблеми з гіроскопом. Продовжує наукові дослідження."
+           data-en="Mars Odyssey has been in Mars orbit for over 22 years. The spacecraft is used as a relay for communication with rovers. In 2012, it was switched to a backup set of equipment due to gyroscope problems. It continues scientific research.">
+          Mars Odyssey перебуває на орбіті Марса понад 22 роки. Апарат використовується як ретранслятор для зв'язку з марсоходами. У 2012 році був переключений на запасний комплект обладнання через проблеми з гіроскопом. Продовжує наукові дослідження.
+        </p>
+      </article>
+    </div>
+  </div>
+
+  <div class="row mt-5">
+    <div class="col-12">
+      <article class="info-card p-4 rounded-4">
+        <h3 class="h5 text-white mb-3">
+          <i class="fas fa-cogs me-2" style="color:#ff8e6e;"></i>
+          <span data-ua="Конструкція та обладнання" data-en="Design and Equipment">Конструкція та обладнання</span>
+        </h3>
+        <p class="text-light-emphasis mb-0" style="line-height:1.8;"
+           data-ua="Стартова маса КА Mars Odyssey — 725,0 кг, суха маса — 331,8 кг, з яких 44,5 кг доводиться на наукову апаратуру. За конструкцією КА схожий на станцію Mars Climate Orbiter. У стартовому положенні КА має розміри 2,2 × 2,6 × 1,7 м, довжина розгорнутої сонячної батареї — 5,8 м. Відмінною рисою є 6-метрова штанга, на якій розміщені датчики гамма-спектрометра GRS. До складу рухової установки входять основний двигун тягою 640 ньютонів, двигуни орієнтації і двигуни малої тяги. Підсистема електроживлення включає трисекційну сонячну батарею площею 7 м² з фотоелектричними перетворювачами на арсеніді галію, акумуляторну батарею ємністю 16 А·год. Підсистема управління має дубльований радіаційно-стійкий керуючий процесор RAD6000 зі 128 Мбайт оперативної пам'яті."
+           data-en="The launch mass of Mars Odyssey is 725.0 kg, dry mass — 331.8 kg, of which 44.5 kg is scientific equipment. The design is similar to the Mars Climate Orbiter station. In launch configuration, the spacecraft measures 2.2 × 2.6 × 1.7 m, with a deployed solar array length of 5.8 m. A distinctive feature is a 6-meter boom carrying the GRS gamma-ray spectrometer sensors. The propulsion system includes a main engine with 640 N thrust, attitude control engines, and small thrusters. The power subsystem includes a three-section solar array with an area of 7 m² with gallium arsenide photovoltaic converters, and a 16 A·h battery. The control subsystem has a redundant radiation-hardened RAD6000 processor with 128 MB of RAM.">
+          Стартова маса КА Mars Odyssey — 725,0 кг, суха маса — 331,8 кг, з яких 44,5 кг доводиться на наукову апаратуру. За конструкцією КА схожий на станцію Mars Climate Orbiter. У стартовому положенні КА має розміри 2,2 × 2,6 × 1,7 м, довжина розгорнутої сонячної батареї — 5,8 м. Відмінною рисою є 6-метрова штанга, на якій розміщені датчики гамма-спектрометра GRS. До складу рухової установки входять основний двигун тягою 640 ньютонів, двигуни орієнтації і двигуни малої тяги. Підсистема електроживлення включає трисекційну сонячну батарею площею 7 м² з фотоелектричними перетворювачами на арсеніді галію, акумуляторну батарею ємністю 16 А·год. Підсистема управління має дубльований радіаційно-стійкий керуючий процесор RAD6000 зі 128 Мбайт оперативної пам'яті.
+        </p>
+      </article>
+    </div>
+  </div>
+
+  <!-- ============================================================ -->
+  <!-- ===== 3D-МОДЕЛЬ MARS ODYSSEY ===== -->
+  <!-- ============================================================ -->
+  <div class="section-title mt-5 mb-4">
+    <h2 class="h3 text-white mb-1">
+      <i class="fas fa-cube me-2" style="color:#ff8e6e;"></i>
+      <span data-ua="3D-модель Mars Odyssey" data-en="Mars Odyssey 3D Model">3D-модель Mars Odyssey</span>
+    </h2>
+    <p class="text-light-emphasis mb-0"
+       data-ua="Обертай модель мишкою або пальцем, щоб роздивитись апарат з усіх боків"
+       data-en="Rotate the model with your mouse or finger to view the spacecraft from all sides">
+      Обертай модель мишкою або пальцем, щоб роздивитись апарат з усіх боків
+    </p>
+  </div>
+
+  <div class="row">
+    <div class="col-12">
+      <div class="model-viewer-box model-viewer-mars rounded-4 overflow-hidden">
+        <model-viewer
+          src="Odyssey.glb"
+          alt="3D-модель космічного апарата Mars Odyssey"
+          camera-controls
+          auto-rotate
+          auto-rotate-delay="500"
+          rotation-per-second="25deg"
+          shadow-intensity="0.6"
+          exposure="1.1"
+          environment-image="neutral"
+          camera-orbit="45deg 65deg 2.5m"
+          min-camera-orbit="auto 0deg auto"
+          max-camera-orbit="auto 90deg auto"
+          ar
+          ar-modes="webxr scene-viewer quick-look"
+          poster-color="#2b1108"
+          reveal="auto">
+          <!-- Fallback, якщо браузер не підтримує model-viewer -->
+          <div slot="poster" class="model-poster">
+            <i class="fas fa-cube"></i>
+            <p data-ua="3D-модель недоступна" data-en="3D model unavailable">3D-модель недоступна</p>
+          </div>
+        </model-viewer>
+      </div>
+      <p class="model-hint mt-3 mb-0">
+        <i class="fas fa-hand-pointer me-1"></i>
+        <span data-ua="Крути, масштабуй, наближай — усе працює прямо в браузері"
+              data-en="Rotate, zoom, and pan — all works right in your browser">Крути, масштабуй, наближай — усе працює прямо в браузері</span>
+      </p>
+    </div>
+  </div>
+
+</div>
+
+<script src="govnishe.js"></script>
+</body>
+</html>

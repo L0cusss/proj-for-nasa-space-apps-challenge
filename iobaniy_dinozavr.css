@@ -1,0 +1,235 @@
+/* ============================================================ */
+/* ===== БАЗОВІ НАЛАШТУВАННЯ ===== */
+/* ============================================================ */
+* {
+    box-sizing: border-box;
+}
+
+.game-page {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(145deg, #0b1a2a 0%, #1d2b3f 100%);
+    color: white;
+    font-family: 'Segoe UI', Roboto, system-ui, -apple-system, sans-serif;
+    padding: 0 0 1.5rem 0;
+}
+
+/* ============================================================ */
+/* ===== ОБГОРТКА ГРИ ===== */
+/* ============================================================ */
+.game-wrapper {
+    padding-top: 1rem;
+}
+
+.game-header {
+    text-align: center;
+    padding: 25px 15px 20px;
+}
+
+.game-header h1 {
+    font-size: clamp(28px, 5vw, 48px);
+    font-weight: 900;
+    color: white;
+    text-shadow: 0 0 20px #448aff, 0 0 40px #448aff66;
+    margin: 0 0 10px;
+    letter-spacing: -0.02em;
+}
+
+.game-header p {
+    color: #9eb9e9;
+    margin: 0;
+    font-size: 1.05rem;
+}
+
+/* ============================================================ */
+/* ===== КАРТИНКА ===== */
+/* ============================================================ */
+.apollo-image {
+    width: 100%;
+    max-height: 220px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 1px solid #324b7d;
+    margin-bottom: 20px;
+    display: block;
+    box-shadow: 0 12px 28px -8px rgba(0, 0, 0, 0.6);
+}
+
+/* ============================================================ */
+/* ===== КОНТЕЙНЕР ГРИ ===== */
+/* ============================================================ */
+.game-container {
+    max-width: 950px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.game-box {
+    position: relative;
+    overflow: hidden;
+    border: 2px solid #4169a9;
+    border-radius: 20px;
+    box-shadow: 0 0 30px #164b9c66, 0 20px 40px -10px rgba(0, 0, 0, 0.7);
+    background: #080e25;
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    touch-action: manipulation;
+    border-radius: 18px;
+}
+
+/* ============================================================ */
+/* ===== ІНДИКАТОРИ ===== */
+/* ============================================================ */
+.score {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    text-shadow: 0 0 10px #448aff;
+    pointer-events: none;
+    letter-spacing: 0.5px;
+}
+
+.shield-indicator {
+    position: absolute;
+    top: 15px;
+    left: 20px;
+    color: #50c8ff;
+    font-size: 16px;
+    font-weight: bold;
+    text-shadow: 0 0 10px #50c8ff;
+    opacity: 0;
+    transition: opacity 0.2s;
+    pointer-events: none;
+}
+
+.shield-indicator.active {
+    opacity: 1;
+    animation: shieldPulse 0.8s infinite alternate;
+}
+
+@keyframes shieldPulse {
+    from { transform: scale(1); }
+    to   { transform: scale(1.08); }
+}
+
+/* ============================================================ */
+/* ===== КНОПКИ ===== */
+/* ============================================================ */
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.controls button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #3a6ea5, #5d3f8c);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.15s, transform 0.1s, box-shadow 0.2s;
+    box-shadow: 0 6px 14px -4px rgba(80, 140, 220, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.controls button:hover {
+    background: linear-gradient(135deg, #4f85c2, #7a54b3);
+    box-shadow: 0 10px 20px -4px rgba(120, 100, 255, 0.7);
+}
+
+.controls button:active {
+    transform: scale(0.96);
+}
+
+/* ============================================================ */
+/* ===== ІНФО ===== */
+/* ============================================================ */
+.info {
+    text-align: center;
+    color: #9eb9e9;
+    margin-top: 20px;
+}
+
+.info h3 {
+    color: white;
+    margin-bottom: 12px;
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.info p {
+    margin: 6px 0;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.info b {
+    color: #ffd54f;
+}
+
+/* ============================================================ */
+/* ===== АДАПТИВ ===== */
+/* ============================================================ */
+@media (max-width: 768px) {
+    .game-header {
+        padding: 15px 10px 15px;
+    }
+    .game-header h1 {
+        font-size: 1.8rem;
+    }
+    .game-header p {
+        font-size: 0.9rem;
+    }
+    .game-container {
+        padding: 12px;
+    }
+    .apollo-image {
+        max-height: 160px;
+        margin-bottom: 15px;
+    }
+    .score {
+        font-size: 16px;
+        top: 10px;
+        right: 12px;
+    }
+    .shield-indicator {
+        font-size: 13px;
+        top: 10px;
+        left: 12px;
+    }
+    .controls button {
+        padding: 10px 18px;
+        font-size: 14px;
+    }
+    .info h3 {
+        font-size: 1.05rem;
+    }
+    .info p {
+        font-size: 0.85rem;
+    }
+}
+
+/* Перемикач мови в хедері на сторінці гри */
+.game-page .lang-switch {
+  /* успадковує стилі з govno.css */
+}
+
+/* Індикатор щита з перекладом */
+.shield-indicator {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+

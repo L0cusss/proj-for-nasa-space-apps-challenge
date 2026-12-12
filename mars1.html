@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Opportunity · Details</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="govno.css">
+  <!-- 3D-модель (model-viewer) -->
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
+</head>
+<body class="detail-page mars-detail-page">
+
+<!-- ===== ХЕДЕР ===== -->
+<header class="site-header">
+  <div class="container-fluid header-inner">
+    <a href="index.html" class="logo">
+      <i class="fas fa-rocket"></i>
+      <span>FiveCore<span class="logo-accent"></span></span>
+    </a>
+    <div class="header-actions">
+      <div class="lang-switch">
+        <button type="button" class="lang-btn active" data-lang="ua">UA</button>
+        <span class="lang-divider">|</span>
+        <button type="button" class="lang-btn" data-lang="en">EN</button>
+      </div>
+      <button type="button" class="btn-random btn-random-moon" id="randomMoon">
+        <i class="fas fa-moon"></i>
+        <span data-ua="Місяць" data-en="Moon">Місяць</span>
+      </button>
+      <button type="button" class="btn-random btn-random-mars" id="randomMars">
+        <i class="fas fa-planet-ringed"></i>
+        <span data-ua="Марс" data-en="Mars">Марс</span>
+      </button>
+      <button type="button" class="btn-random btn-random-deep" id="randomDeep">
+        <i class="fas fa-star"></i>
+        <span data-ua="Далекий космос" data-en="Deep Space">Далекий космос</span>
+      </button>
+      <a href="index.html" class="btn-home">
+        <i class="fas fa-house"></i>
+        <span data-ua="Головна" data-en="Home">Головна</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<div class="container py-5">
+  <a href="index.html" class="btn btn-outline-light btn-sm mb-4 rounded-pill">
+    <i class="fas fa-arrow-left me-1"></i>
+    <span data-ua="Назад до карток" data-en="Back to cards">Назад до карток</span>
+  </a>
+
+  <header class="text-center mb-5">
+    <h1 class="display-5 fw-bold text-white">
+      <i class="fas fa-car-side me-2" style="color:#ff8e6e;"></i>
+      Opportunity
+    </h1>
+    <p class="lead text-light-emphasis"
+       data-ua="Марсохід NASA, що працював на Марсі 15 років"
+       data-en="NASA rover that operated on Mars for 15 years">Марсохід NASA, що працював на Марсі 15 років</p>
+  </header>
+
+  <!-- Галерея -->
+  <div class="row g-3 mb-5">
+    <div class="col-md-8">
+      <div class="gallery-main rounded-4 overflow-hidden">
+        <img src="https://kor.ill.in.ua/m/1200x0/2162764.jpg" alt="Opportunity rover" class="w-100 h-100 object-fit-cover">
+      </div>
+    </div>
+    <div class="col-md-4 d-flex flex-column gap-3">
+      <div class="gallery-thumb rounded-4 overflow-hidden flex-fill">
+        <img src="https://universemagazine.com/wp-content/uploads/2019/02/1158px-Opportunity_r
+over_lifetime_progress_map.jpg" alt="Opportunity on Mars" class="w-100 h-100 object-fit-cover">
+      </div>
+      <div class="gallery-thumb rounded-4 overflow-hidden flex-fill">
+        <img src="https://cdn.mos.cms.futurecdn.net/nmZohGRNKTUHu5834T3KYF-750-80.jpg.webp" alt="Opportunity solar panels" class="w-100 h-100 object-fit-cover">
+      </div>
+    </div>
+  </div>
+
+  <!-- Основна інформація -->
+  <div class="row g-4">
+    <div class="col-lg-8">
+      <article class="info-card p-4 rounded-4">
+        <h3 class="h5 text-white mb-3">
+          <i class="fas fa-info-circle me-2" style="color:#ff8e6e;"></i>
+          <span data-ua="Загальна інформація" data-en="General Information">Загальна інформація</span>
+        </h3>
+        <p class="text-light-emphasis mb-3" style="line-height:1.8;"
+           data-ua="Opportunity — другий марсохід NASA з двох запущених у рамках проєкту Mars Exploration Rover. Було запущено із Землі 7 липня 2003 року. Посадка на Марс спускного апарата відбулася 25 січня 2004 року."
+           data-en="Opportunity is NASA's second rover of the two launched under the Mars Exploration Rover project. It was launched from Earth on July 7, 2003. The landing on Mars took place on January 25, 2004.">
+          <strong class="text-white">Opportunity</strong> — другий марсохід NASA з двох запущених у рамках проєкту Mars Exploration Rover. Було запущено із Землі 7 липня 2003 року. Посадка на Марс спускного апарата відбулася 25 січня 2004 року.
+        </p>
+        <p class="text-light-emphasis mb-3" style="line-height:1.8;"
+           data-ua="Було заплановано, що місія триватиме 92,5 земної доби. Однак апарат пропрацював до 10 червня 2018 року, коли від нього було отримано останній сигнал. Загалом на Марсі Opportunity пропрацював 15 земних років та 8 місяців. За цей час апарат подолав 45,16 км поверхнею Марса."
+           data-en="The mission was planned to last 92.5 Earth days. However, the rover operated until June 10, 2018, when the last signal was received. In total, Opportunity worked on Mars for 15 Earth years and 8 months. During this time, it covered 45.16 km on the Martian surface.">
+          Було заплановано, що місія триватиме 92,5 земної доби. Однак апарат пропрацював до 10 червня 2018 року, коли від нього було отримано останній сигнал. Загалом на Марсі Opportunity пропрацював 15 земних років та 8 місяців. За цей час апарат подолав 45,16 км поверхнею Марса.
+        </p>
+        <p class="text-light-emphasis mb-0" style="line-height:1.8;"
+           data-ua="13 лютого 2019 року NASA офіційно оголосило про завершення проєкту. Opportunity став апаратом, який найдовше пропрацював на Марсі. Попередній рекорд належав апарату «Вікінг-1», який пропрацював з 1976 по 1982 роки."
+           data-en="On February 13, 2019, NASA officially announced the end of the project. Opportunity became the longest-operating spacecraft on Mars. The previous record belonged to Viking 1, which operated from 1976 to 1982.">
+          13 лютого 2019 року NASA офіційно оголосило про завершення проєкту. Opportunity став апаратом, який найдовше пропрацював на Марсі. Попередній рекорд належав апарату «Вікінг-1», який пропрацював з 1976 по 1982 роки.
+        </p>
+      </article>
+    </div>
+
+    <!-- Характеристики -->
+    <div class="col-lg-4">
+      <aside class="info-card p-4 rounded-4 h-100">
+        <h3 class="h5 text-white mb-3">
+          <i class="fas fa-cogs me-2" style="color:#ff8e6e;"></i>
+          <span data-ua="Характеристики" data-en="Specifications">Характеристики</span>
+        </h3>
+        <ul class="spec-list list-unstyled mb-0">
+          <li><span data-ua="Назва" data-en="Name">Назва</span><strong>Opportunity</strong></li>
+          <li><span data-ua="Країна" data-en="Country">Країна</span><strong data-ua="США (NASA)" data-en="USA (NASA)">США (NASA)</strong></li>
+          <li><span data-ua="Запуск" data-en="Launch">Запуск</span><strong>2003</strong></li>
+          <li><span data-ua="Посадка" data-en="Landing">Посадка</span><strong>2004</strong></li>
+          <li><span data-ua="Кінець місії" data-en="End of mission">Кінець місії</span><strong>2018</strong></li>
+          <li><span data-ua="Час роботи" data-en="Operating time">Час роботи</span><strong data-ua="15 років 8 міс" data-en="15 years 8 months">15 років 8 міс</strong></li>
+          <li><span data-ua="Пройдено" data-en="Distance traveled">Пройдено</span><strong>45.16 km</strong></li>
+          <li><span data-ua="Живлення" data-en="Power source">Живлення</span><strong data-ua="Сонячні панелі" data-en="Solar panels">Сонячні панелі</strong></li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+
+  <!-- Блок: Завдання, відкриття, стан -->
+  <div class="section-title mt-5 mb-4">
+    <h2 class="h3 text-white mb-1">
+      <i class="fas fa-list-check me-2" style="color:#ff8e6e;"></i>
+      <span data-ua="Завдання, відкриття та стан" data-en="Mission, Discoveries, and Status">Завдання, відкриття та стан</span>
+    </h2>
+    <p class="text-light-emphasis mb-0"
+       data-ua="Ключові факти про місію Opportunity"
+       data-en="Key facts about the Opportunity mission">Ключові факти про місію Opportunity</p>
+  </div>
+
+  <div class="row g-4">
+
+    <div class="col-lg-4">
+      <article class="info-card p-4 rounded-4 h-100">
+        <div class="info-icon mb-3"><i class="fas fa-bullseye"></i></div>
+        <h3 class="h5 text-white mb-3" data-ua="Для чого відправили" data-en="Why it was sent">Для чого відправили</h3>
+        <p class="text-light-emphasis mb-0" style="line-height:1.8;"
+           data-ua="Основним завданням місії було вивчення осадових порід, які, як передбачалося, мали утворитися в кратерах (Гусєва, Еребус) і суміжних, де колись могло бути озеро або море. Однак класичні осадові породи знайдені не були, у кратері зустрічалися переважно породи вулканічного походження."
+           data-en="The main task of the mission was to study sedimentary rocks that were expected to have formed in craters (Gusev, Erebus) and adjacent areas where a lake or sea might once have existed. However, classic sedimentary rocks were not found; the crater contained mostly volcanic rocks.">
+          Основним завданням місії було вивчення осадових порід, які, як передбачалося, мали утворитися в кратерах (Гусєва, Еребус) і суміжних, де колись могло бути озеро або море. Однак класичні осадові породи знайдені не були, у кратері зустрічалися переважно породи вулканічного походження.
+        </p>
+      </article>
+    </div>
+
+    <div class="col-lg-4">
+      <article class="info-card p-4 rounded-4 h-100">
+        <div class="info-icon mb-3"><i class="fas fa-flask"></i></div>
+        <h3 class="h5 text-white mb-3" data-ua="Наукові відкриття" data-en="Scientific Discoveries">Наукові відкриття</h3>
+        <p class="text-light-emphasis mb-0" style="line-height:1.8;"
+           data-ua="Opportunity виявив численні докази давньої води на Марсі. Знайшов мінерали, що утворюються у водному середовищі (гематит, гіпс). Виявив сліди давніх озер і річок. Досліджував кратер Індевор та метеорит Heat Shield Rock. Встановив, що Марс колись був теплішим і вологішим."
+           data-en="Opportunity found numerous evidence of ancient water on Mars. Discovered minerals that form in aquatic environments (hematite, gypsum). Found traces of ancient lakes and rivers. Studied Endeavour Crater and the Heat Shield Rock meteorite. Established that Mars was once warmer and wetter.">
+          Opportunity виявив численні докази давньої води на Марсі. Знайшов мінерали, що утворюються у водному середовищі (гематит, гіпс). Виявив сліди давніх озер і річок. Досліджував кратер Індевор та метеорит Heat Shield Rock. Встановив, що Марс колись був теплішим і вологішим.
+        </p>
+      </article>
+    </div>
+
+    <div class="col-lg-4">
+      <article class="info-card p-4 rounded-4 h-100">
+        <div class="info-icon mb-3"><i class="fas fa-satellite"></i></div>
+        <h3 class="h5 text-white mb-3" data-ua="Що з ним зараз" data-en="Where it is now">Що з ним зараз</h3>
+        <p class="text-light-emphasis mb-0" style="line-height:1.8;"
+           data-ua="Останній сигнал від Opportunity отримано 10 червня 2018 року. Ймовірно, апарат вийшов з ладу через потужну пилову бурю, яка закрила сонячні панелі. 13 лютого 2019 року NASA офіційно оголосило про завершення місії. Opportunity залишається на Марсі в кратері Індевор."
+           data-en="The last signal from Opportunity was received on June 10, 2018. The rover likely failed due to a powerful dust storm that covered its solar panels. On February 13, 2019, NASA officially announced the end of the mission. Opportunity remains on Mars in Endeavour Crater.">
+          Останній сигнал від Opportunity отримано 10 червня 2018 року. Ймовірно, апарат вийшов з ладу через потужну пилову бурю, яка закрила сонячні панелі. 13 лютого 2019 року NASA офіційно оголосило про завершення місії. Opportunity залишається на Марсі в кратері Індевор.
+        </p>
+      </article>
+    </div>
+
+  </div>
+
+  <!-- Додаткова інформація про енергозабезпечення -->
+  <div class="row mt-5">
+    <div class="col-12">
+      <article class="info-card p-4 rounded-4">
+        <h3 class="h5 text-white mb-3">
+          <i class="fas fa-solar-panel me-2" style="color:#ff8e6e;"></i>
+          <span data-ua="Енергозабезпечення та інновації" data-en="Power System and Innovations">Енергозабезпечення та інновації</span>
+        </h3>
+        <p class="text-light-emphasis mb-0" style="line-height:1.8;"
+           data-ua="Марсохід Opportunity був запущений ракетою-носієм Delta II 7925-H. Електроенергію для живлення систем виробляють панелі сонячних батарей, розміщені на «крилах» марсохода. Ще одним нововведенням для марсоходів є додавання потрійного шару з арсеніду галію — це перше в історії дослідження Марса використання тришарових сонячних батарей. Осередки батарей здатні поглинути більше сонячного світла, ніж застаріла версія, встановлена на марсоході «Соджорнер» (1997). Сонячні елементи містяться в трьох шарах і виробляють більше електроенергії для підзарядки літій-іонних акумуляторів."
+           data-en="The Opportunity rover was launched by a Delta II 7925-H rocket. Electricity for the systems is generated by solar panels mounted on the rover's 'wings'. Another innovation for rovers is the addition of a triple layer of gallium arsenide — the first use of triple-junction solar cells in Mars exploration history. The cells can absorb more sunlight than the older version installed on the Sojourner rover (1997). Solar cells are contained in three layers and generate more electricity to charge lithium-ion batteries.">
+          Марсохід Opportunity був запущений ракетою-носієм Delta II 7925-H. Електроенергію для живлення систем виробляють панелі сонячних батарей, розміщені на «крилах» марсохода. Ще одним нововведенням для марсоходів є додавання потрійного шару з арсеніду галію — це перше в історії дослідження Марса використання тришарових сонячних батарей. Осередки батарей здатні поглинути більше сонячного світла, ніж застаріла версія, встановлена на марсоході «Соджорнер» (1997). Сонячні елементи містяться в трьох шарах і виробляють більше електроенергії для підзарядки літій-іонних акумуляторів.
+        </p>
+      </article>
+    </div>
+  </div>
+
+  <!-- ============================================================ -->
+  <!-- ===== 3D-МОДЕЛЬ CURIOSITY ===== -->
+  <!-- ============================================================ -->
+  <div class="section-title mt-5 mb-4">
+    <h2 class="h3 text-white mb-1">
+      <i class="fas fa-cube me-2" style="color:#ff8e6e;"></i>
+      <span data-ua="3D-модель Curiosity" data-en="Curiosity 3D Model">3D-модель Curiosity</span>
+    </h2>
+    <p class="text-light-emphasis mb-0"
+       data-ua="Обертай модель мишкою або пальцем, щоб роздивитись ровер з усіх боків"
+       data-en="Rotate the model with your mouse or finger to view the rover from all sides">
+      Обертай модель мишкою або пальцем, щоб роздивитись ровер з усіх боків
+    </p>
+  </div>
+
+  <div class="row">
+    <div class="col-12">
+      <div class="model-viewer-box model-viewer-mars rounded-4 overflow-hidden">
+        <model-viewer
+          src="Curiosity.glb"
+          alt="3D-модель марсохода Curiosity"
+          camera-controls
+          auto-rotate
+          auto-rotate-delay="500"
+          rotation-per-second="25deg"
+          shadow-intensity="0.6"
+          exposure="1.1"
+          environment-image="neutral"
+          camera-orbit="45deg 65deg 2.5m"
+          min-camera-orbit="auto 0deg auto"
+          max-camera-orbit="auto 90deg auto"
+          ar
+          ar-modes="webxr scene-viewer quick-look"
+          poster-color="#2b1108"
+          reveal="auto">
+          <!-- Fallback, якщо браузер не підтримує model-viewer -->
+          <div slot="poster" class="model-poster">
+            <i class="fas fa-cube"></i>
+            <p data-ua="3D-модель недоступна" data-en="3D model unavailable">3D-модель недоступна</p>
+          </div>
+        </model-viewer>
+      </div>
+      <p class="model-hint mt-3 mb-0">
+        <i class="fas fa-hand-pointer me-1"></i>
+        <span data-ua="Крути, масштабуй, наближай — усе працює прямо в браузері"
+              data-en="Rotate, zoom, and pan — all works right in your browser">Крути, масштабуй, наближай — усе працює прямо в браузері</span>
+      </p>
+    </div>
+  </div>
+
+</div>
+
+<script src="govnishe.js"></script>
+</body>
+</html>

@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Curiosity · Details</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="govno.css">
+  <!-- 3D-модель (model-viewer) -->
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
+</head>
+<body class="detail-page mars-detail-page">
+
+<!-- ===== ХЕДЕР ===== -->
+<header class="site-header">
+  <div class="container-fluid header-inner">
+    <a href="index.html" class="logo">
+      <i class="fas fa-rocket"></i>
+      <span>FiveCore<span class="logo-accent"></span></span>
+    </a>
+    <div class="header-actions">
+      <div class="lang-switch">
+        <button type="button" class="lang-btn active" data-lang="ua">UA</button>
+        <span class="lang-divider">|</span>
+        <button type="button" class="lang-btn" data-lang="en">EN</button>
+      </div>
+      <button type="button" class="btn-random btn-random-moon" id="randomMoon">
+        <i class="fas fa-moon"></i>
+        <span data-ua="Місяць" data-en="Moon">Місяць</span>
+      </button>
+      <button type="button" class="btn-random btn-random-mars" id="randomMars">
+        <i class="fas fa-planet-ringed"></i>
+        <span data-ua="Марс" data-en="Mars">Марс</span>
+      </button>
+      <button type="button" class="btn-random btn-random-deep" id="randomDeep">
+        <i class="fas fa-star"></i>
+        <span data-ua="Далекий космос" data-en="Deep Space">Далекий космос</span>
+      </button>
+      <a href="index.html" class="btn-home">
+        <i class="fas fa-house"></i>
+        <span data-ua="Головна" data-en="Home">Головна</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<div class="container py-5">
+  <a href="index.html" class="btn btn-outline-light btn-sm mb-4 rounded-pill">
+    <i class="fas fa-arrow-left me-1"></i>
+    <span data-ua="Назад до карток" data-en="Back to cards">Назад до карток</span>
+  </a>
+
+  <header class="text-center mb-5">
+    <h1 class="display-5 fw-bold text-white">
+      <i class="fas fa-car-side me-2" style="color:#ff8e6e;"></i>
+      Curiosity
+    </h1>
+    <p class="lead text-light-emphasis"
+       data-ua="Марсіанська наукова лабораторія NASA"
+       data-en="NASA's Mars Science Laboratory">Марсіанська наукова лабораторія NASA</p>
+  </header>
+
+  <!-- Галерея -->
+  <div class="row g-3 mb-5">
+    <div class="col-md-8">
+      <div class="gallery-main rounded-4 overflow-hidden">
+        <img src="https://static.ukrinform.com/photos/2021_11/thumb_files/630_360_1636121888-995.jpg" alt="Curiosity rover" class="w-100 h-100 object-fit-cover">
+      </div>
+    </div>
+    <div class="col-md-4 d-flex flex-column gap-3">
+      <div class="gallery-thumb rounded-4 overflow-hidden flex-fill">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/PIA16239_High-Resolution_Self-Portrait_by_Curiosity_Rover_Arm_Camera_square.jpg" alt="Curiosity on Mars" class="w-100 h-100 object-fit-cover">
+      </div>
+      <div class="gallery-thumb rounded-4 overflow-hidden flex-fill">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Curiosity_-_The_Next_Mars_Rover.jpg" alt="Curiosity self-portrait" class="w-100 h-100 object-fit-cover">
+      </div>
+    </div>
+  </div>
+
+  <!-- Основна інформація -->
+  <div class="row g-4">
+    <div class="col-lg-8">
+      <article class="info-card p-4 rounded-4">
+        <h3 class="h5 text-white mb-3">
+          <i class="fas fa-info-circle me-2" style="color:#ff8e6e;"></i>
+          <span data-ua="Загальна інформація" data-en="General Information">Загальна інформація</span>
+        </h3>
+        <p class="text-light-emphasis mb-3" style="line-height:1.8;"
+           data-ua="Curiosity — роботизований ровер, розмірами з автомобіль, який досліджує планету Марс та є частиною програми NASA «Марсіанська наукова лабораторія». Запущений з мису Канаверал 26 листопада 2011 року на борту космічного корабля «Марсіанська наукова лабораторія» і приземлився на Aeolis Palus у кратері Ґейла на Марсі 6 серпня 2012 року."
+           data-en="Curiosity is a car-sized robotic rover exploring the planet Mars as part of NASA's Mars Science Laboratory program. It was launched from Cape Canaveral on November 26, 2011 aboard the Mars Science Laboratory spacecraft and landed at Aeolis Palus in Gale Crater on Mars on August 6, 2012.">
+          <strong class="text-white">Curiosity</strong> — роботизований ровер, розмірами з автомобіль, який досліджує планету Марс та є частиною програми NASA «Марсіанська наукова лабораторія». Запущений з мису Канаверал 26 листопада 2011 року на борту космічного корабля «Марсіанська наукова лабораторія» і приземлився на Aeolis Palus у кратері Ґейла на Марсі 6 серпня 2012 року.
+        </p>
+        <p class="text-light-emphasis mb-3" style="line-height:1.8;"
+           data-ua="Місце посадки Bradbury Landing розташовується менше ніж за 2,4 км від точки приземлення марсохода після подорожі завдовжки 563 млн км."
+           data-en="The Bradbury Landing site is located less than 2.4 km from the rover's touchdown point after a journey of 563 million km.">
+          Місце посадки Bradbury Landing розташовується менше ніж за 2,4 км від точки приземлення марсохода після подорожі завдовжки 563 млн км.
+        </p>
+        <p class="text-light-emphasis mb-0" style="line-height:1.8;"
+           data-ua="Мета марсохода охоплює дослідження клімату та геології Марса; чи були у вибраній ділянці кратера Ґейла коли-небудь сприятливі умови навколишнього середовища для мікробного життя, включаючи дослідження ролі води і заселення планети в процесі підготовки для подальшого освоєння космосу людиною."
+           data-en="The rover's goal includes studying the climate and geology of Mars; whether the selected area of Gale Crater ever had environmental conditions favorable for microbial life, including studying the role of water and the planet's habitability in preparation for future human exploration of space.">
+          Мета марсохода охоплює дослідження клімату та геології Марса; чи були у вибраній ділянці кратера Ґейла коли-небудь сприятливі умови навколишнього середовища для мікробного життя, включаючи дослідження ролі води і заселення планети в процесі підготовки для подальшого освоєння космосу людиною.
+        </p>
+      </article>
+    </div>
+
+    <!-- Характеристики -->
+    <div class="col-lg-4">
+      <aside class="info-card p-4 rounded-4 h-100">
+        <h3 class="h5 text-white mb-3">
+          <i class="fas fa-cogs me-2" style="color:#ff8e6e;"></i>
+          <span data-ua="Характеристики" data-en="Specifications">Характеристики</span>
+        </h3>
+        <ul class="spec-list list-unstyled mb-0">
+          <li><span data-ua="Назва" data-en="Name">Назва</span><strong>Curiosity</strong></li>
+          <li><span data-ua="Країна" data-en="Country">Країна</span><strong data-ua="США (NASA)" data-en="USA (NASA)">США (NASA)</strong></li>
+          <li><span data-ua="Запуск" data-en="Launch">Запуск</span><strong>2011</strong></li>
+          <li><span data-ua="Посадка" data-en="Landing">Посадка</span><strong>2012</strong></li>
+          <li><span data-ua="Маса ровера" data-en="Rover mass">Маса ровера</span><strong>899 kg</strong></li>
+          <li><span data-ua="Наукове обладнання" data-en="Scientific equipment">Наукове обладнання</span><strong>80 kg</strong></li>
+          <li><span data-ua="Місце посадки" data-en="Landing site">Місце посадки</span><strong>Gale Crater</strong></li>
+          <li><span data-ua="Статус" data-en="Status">Статус</span><strong data-ua="Активний" data-en="Active">Активний</strong></li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+
+  <!-- Блок: Завдання, відкриття, стан -->
+  <div class="section-title mt-5 mb-4">
+    <h2 class="h3 text-white mb-1">
+      <i class="fas fa-list-check me-2" style="color:#ff8e6e;"></i>
+      <span data-ua="Завдання, відкриття та стан" data-en="Mission, Discoveries, and Status">Завдання, відкриття та стан</span>
+    </h2>
+    <p class="text-light-emphasis mb-0"
+       data-ua="Ключові факти про місію Curiosity"
+       data-en="Key facts about the Curiosity mission">Ключові факти про місію Curiosity</p>
+  </div>
+
+  <div class="row g-4">
+
+    <div class="col-lg-4">
+      <article class="info-card p-4 rounded-4 h-100">
+        <div class="info-icon mb-3"><i class="fas fa-bullseye"></i></div>
+        <h3 class="h5 text-white mb-3" data-ua="Для чого відправили" data-en="Why it was sent">Для чого відправили</h3>
+        <p class="text-light-emphasis mb-0" style="line-height:1.8;"
+           data-ua="Для дослідження клімату та геології Марса, визначення, чи були у кратері Ґейла сприятливі умови для мікробного життя, вивчення ролі води та підготовки до майбутнього освоєння Марса людиною."
+           data-en="To study the climate and geology of Mars, determine whether Gale Crater ever had conditions favorable for microbial life, study the role of water, and prepare for future human exploration of Mars.">
+          Для дослідження клімату та геології Марса, визначення, чи були у кратері Ґейла сприятливі умови для мікробного життя, вивчення ролі води та підготовки до майбутнього освоєння Марса людиною.
+        </p>
+      </article>
+    </div>
+
+    <div class="col-lg-4">
+      <article class="info-card p-4 rounded-4 h-100">
+        <div class="info-icon mb-3"><i class="fas fa-flask"></i></div>
+        <h3 class="h5 text-white mb-3" data-ua="Наукові відкриття" data-en="Scientific Discoveries">Наукові відкриття</h3>
+        <p class="text-light-emphasis mb-0" style="line-height:1.8;"
+           data-ua="Curiosity виявив докази давніх озер і річок у кратері Ґейла. Знайшов органічні молекули в осадових породах. Встановив, що Марс колись мав сприятливі умови для життя. Виявив сезонні коливання метану в атмосфері. Досліджує гору Еоліда (Mount Sharp) — центральну вершину кратера Ґейла."
+           data-en="Curiosity found evidence of ancient lakes and rivers in Gale Crater. Discovered organic molecules in sedimentary rocks. Established that Mars once had conditions favorable for life. Detected seasonal methane variations in the atmosphere. It is studying Aeolis Mons (Mount Sharp) — the central peak of Gale Crater.">
+          Curiosity виявив докази давніх озер і річок у кратері Ґейла. Знайшов органічні молекули в осадових породах. Встановив, що Марс колись мав сприятливі умови для життя. Виявив сезонні коливання метану в атмосфері. Досліджує гору Еоліда (Mount Sharp) — центральну вершину кратера Ґейла.
+        </p>
+      </article>
+    </div>
+
+    <div class="col-lg-4">
+      <article class="info-card p-4 rounded-4 h-100">
+        <div class="info-icon mb-3"><i class="fas fa-satellite"></i></div>
+        <h3 class="h5 text-white mb-3" data-ua="Що з ним зараз" data-en="Where it is now">Що з ним зараз</h3>
+        <p class="text-light-emphasis mb-0" style="line-height:1.8;"
+           data-ua="Станом на 2025 рік Curiosity продовжує активну роботу в кратері Ґейла, піднімаючись схилами гори Еоліда. Апарат перебуває в робочому стані та передає наукові дані. Місія продовжена безстроково."
+           data-en="As of 2025, Curiosity continues active operations in Gale Crater, climbing the slopes of Aeolis Mons. The rover is operational and transmitting scientific data. The mission has been extended indefinitely.">
+          Станом на 2025 рік Curiosity продовжує активну роботу в кратері Ґейла, піднімаючись схилами гори Еоліда. Апарат перебуває в робочому стані та передає наукові дані. Місія продовжена безстроково.
+        </p>
+      </article>
+    </div>
+
+  </div>
+
+  <!-- Додаткова інформація про наукові прилади -->
+  <div class="row mt-5">
+    <div class="col-12">
+      <article class="info-card p-4 rounded-4">
+        <h3 class="h5 text-white mb-3">
+          <i class="fas fa-microscope me-2" style="color:#ff8e6e;"></i>
+          <span data-ua="Наукові прилади" data-en="Scientific Instruments">Наукові прилади</span>
+        </h3>
+        <p class="text-light-emphasis mb-0" style="line-height:1.8;"
+           data-ua="Наукові прилади апарата дають змогу ефективно виявляти органічні молекули й визначати їх структуру, а також зондувати товстий шар ґрунту в пошуках слідів води за допомогою нейтронного детектора, створеного Роскосмосом. За допомогою інфрачервоного лазера можна видаляти з мінералів зайві нашарування (пил, продукти корозії) й одразу здійснювати лазерний хімічний аналіз на відстані до 10 м. «Серце» наукової апаратури — прилад SAM. Він визначає хімічний склад ґрунту й шукає в ньому органічні молекули. Цей прилад передає п'яту частку всіх даних з Марса."
+           data-en="The rover's scientific instruments allow it to effectively detect organic molecules and determine their structure, as well as probe the thick layer of soil in search of traces of water using a neutron detector created by Roscosmos. An infrared laser can remove excess layers (dust, corrosion products) from minerals and immediately perform laser chemical analysis at a distance of up to 10 m. The 'heart' of the scientific equipment is the SAM instrument. It determines the chemical composition of the soil and searches for organic molecules in it. This instrument transmits a fifth of all data from Mars.">
+          Наукові прилади апарата дають змогу ефективно виявляти органічні молекули й визначати їх структуру, а також зондувати товстий шар ґрунту в пошуках слідів води за допомогою нейтронного детектора, створеного Роскосмосом. За допомогою інфрачервоного лазера можна видаляти з мінералів зайві нашарування (пил, продукти корозії) й одразу здійснювати лазерний хімічний аналіз на відстані до 10 м. «Серце» наукової апаратури — прилад SAM. Він визначає хімічний склад ґрунту й шукає в ньому органічні молекули. Цей прилад передає п'яту частку всіх даних з Марса.
+        </p>
+      </article>
+    </div>
+  </div>
+
+  <!-- ============================================================ -->
+  <!-- ===== 3D-МОДЕЛЬ CURIOSITY ===== -->
+  <!-- ============================================================ -->
+  <div class="section-title mt-5 mb-4">
+    <h2 class="h3 text-white mb-1">
+      <i class="fas fa-cube me-2" style="color:#ff8e6e;"></i>
+      <span data-ua="3D-модель Curiosity" data-en="Curiosity 3D Model">3D-модель Curiosity</span>
+    </h2>
+    <p class="text-light-emphasis mb-0"
+       data-ua="Обертай модель мишкою або пальцем, щоб роздивитись ровер з усіх боків"
+       data-en="Rotate the model with your mouse or finger to view the rover from all sides">
+      Обертай модель мишкою або пальцем, щоб роздивитись ровер з усіх боків
+    </p>
+  </div>
+
+  <div class="row">
+    <div class="col-12">
+      <div class="model-viewer-box model-viewer-mars rounded-4 overflow-hidden">
+        <model-viewer
+          src="Curiosity.glb"
+          alt="3D-модель марсохода Curiosity"
+          camera-controls
+          auto-rotate
+          auto-rotate-delay="500"
+          rotation-per-second="25deg"
+          shadow-intensity="0.6"
+          exposure="1.1"
+          environment-image="neutral"
+          camera-orbit="45deg 65deg 2.5m"
+          min-camera-orbit="auto 0deg auto"
+          max-camera-orbit="auto 90deg auto"
+          ar
+          ar-modes="webxr scene-viewer quick-look"
+          poster-color="#2b1108"
+          reveal="auto">
+          <!-- Fallback, якщо браузер не підтримує model-viewer -->
+          <div slot="poster" class="model-poster">
+            <i class="fas fa-cube"></i>
+            <p data-ua="3D-модель недоступна" data-en="3D model unavailable">3D-модель недоступна</p>
+          </div>
+        </model-viewer>
+      </div>
+      <p class="model-hint mt-3 mb-0">
+        <i class="fas fa-hand-pointer me-1"></i>
+        <span data-ua="Крути, масштабуй, наближай — усе працює прямо в браузері"
+              data-en="Rotate, zoom, and pan — all works right in your browser">Крути, масштабуй, наближай — усе працює прямо в браузері</span>
+      </p>
+    </div>
+  </div>
+
+</div>
+
+<script src="govnishe.js"></script>
+</body>
+</html>
